@@ -139,7 +139,7 @@ input {
     color: var(--couleur-principale);
     padding: 1rem;
     min-width: 0;
-    border-radius: 40px;
+    border-radius: 20px;
     border: 2px solid var(--couleur-principale);
 }
 
