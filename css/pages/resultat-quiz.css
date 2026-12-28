@@ -24,7 +24,7 @@
     padding-inline: 2rem;
 }
 
-/* Taille adaptée à l'écran, texte en italique pour le distinguer du résultat */
+/* Texte en italique pour le distinguer du résultat */
 .resultat-quiz>.resultat>.resultat-avertissement {
     font-size: clamp(0.25rem, 0.2rem + 1vw, 1rem);
     font-style: italic;

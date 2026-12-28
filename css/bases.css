@@ -89,7 +89,6 @@ nav {
 /*-----------------------------------------------------*/
 
 /*-----------------------Images------------------------*/
-/* Les images ne dépassent jamais leur conteneur */
 img {
     max-width: 100%;
     height: auto;

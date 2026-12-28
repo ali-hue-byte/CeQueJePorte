@@ -1,3 +1,11 @@
+/**
+ * Fichier : page-produit.css
+ * Rôle : Définir le style de la page de présentation d'un produit / ressource
+ */
+
+
+
+/*-------------------Lien de retour--------------------*/
 
 #lien-retour{
     text-decoration: none;
@@ -6,7 +14,10 @@
 #lien-retour:visited{
     color: var(--couleur-principale);
 }
-/* Empêche les paddings et bordures de casser tes pourcentages */
+/*-----------------------------------------------------*/
+
+/*------------Structure générale de la page------------*/
+
 .page-produit-structure,
 .page-produit-structure * {
     box-sizing: border-box;
@@ -28,9 +39,16 @@
 
 
 
-/* Ligne principale : Image (50%) + Contenu (50%) */
+/*-----------------------------------------------------*/
+
+/*--------------Bloc image et informations-------------*/
+
 .bloc {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
     display: flex;
+    flex-wrap: wrap;
     align-items: stretch;
     gap: 2rem;
     padding: 1rem;
@@ -42,16 +60,17 @@
 }
 
 .image-Produit {
-    flex: 0 1 10rem;
-    max-width: 30rem;
+    flex: 1 1 15rem;
+    min-width: 0;
+    max-width: min(100%, 30rem);
+    margin: 0 auto;
     border-radius: 12px;
     object-fit: contain;
     height: fit-content;
 }
 
 .contenu {
-    flex: 1;
-    width: 50%;
+    flex: 1 1 20rem;
     min-width: 0;
     display: flex;
     flex-direction: column;
@@ -74,6 +93,11 @@
 
 
 
+/*-----------------------------------------------------*/
+
+/*----------------Description du produit---------------*/
+
+/* pre-line conserve les retours à la ligne du texte */
 .description {
     padding: 1rem;
     background-color: var(--couleur-fond-secondaire);
@@ -84,17 +108,4 @@
     overflow-wrap: anywhere;
 
 }
-
-/* Adaptation automatique sur téléphone */
-@media (max-width: 768px) {
-
-
-    .bloc {
-        flex-direction: column;
-    }
-
-    .image-Produit,
-    .contenu {
-        width: 100%;
-    }
-}
+/*-----------------------------------------------------*/

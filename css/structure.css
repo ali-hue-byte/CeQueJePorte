@@ -33,7 +33,6 @@
     background-color: var(--couleur-principale);
     position: fixed;
     top: clamp(4rem, 5vw, 6rem);
-    /* même hauteur que l’en-tête pour que ca épouse parfaitement */
     left: 0;
     right: 0;
     bottom: 0;
