@@ -120,7 +120,7 @@
       {
         "type": "bouton",
         "texte": "Découvrir le mini-guide",
-        "lien": "",
+        "lien": "page-produit.html?id=MiniGuideMaTeteDeborde",
         "style": {
           "placement": "centre"
         }

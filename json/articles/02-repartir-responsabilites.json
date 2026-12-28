@@ -118,7 +118,7 @@
       {
         "type": "bouton",
         "texte": "Découvrir la fiche",
-        "lien": "",
+        "lien": "page-produit.html?id=RepartirResponsabilites",
         "style": {
           "placement": "centre"
         }

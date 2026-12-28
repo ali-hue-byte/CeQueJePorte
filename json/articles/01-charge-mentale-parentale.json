@@ -149,7 +149,7 @@
             {
                 "type": "bouton",
                 "texte": "Télécharger mon mini-guide gratuit",
-                "lien": "",
+                "lien": "page-produit.html?id=MiniGuideMaTeteDeborde",
                 "style": {
                     "placement": "centre"
                 }

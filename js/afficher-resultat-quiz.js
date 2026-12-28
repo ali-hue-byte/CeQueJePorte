@@ -1,5 +1,5 @@
-/**
- * Fichier : afficher-resultat-quiz.js
+/*
+ * Fichier : afficherResultatQuiz.js
  * Rôle : Afficher le résultat du quiz en fonction du score obtenu.
  */
 
@@ -81,14 +81,61 @@ afficherResultat();
  * Ajoute une carte contenant les informations sur une ressource au document HTML
  * @param {Object} ressource Object contenant les informations de la ressource à afficher
  */
-function ajouterRessource(id, ressource) {
-    console.log(ressource);
+async function ajouterRessource(id, ressource) {
+
     const liste = document.querySelector(".liste-ressources");
 
+    // Si la ressource n'existe pas, chercher dans les articles
+    if (!ressource) {
+        const reponseListe = await fetch("json/liste-articles.json");
+
+        if (!reponseListe.ok) {
+            throw new Error("Impossible de charger la liste des articles");
+        }
+
+        const nomsArticles = await reponseListe.json();
+
+        for (const nom of nomsArticles) {
+            if (nom.replace(".json", "") === id) {
+
+                const reponse = await fetch(`json/articles/${nom}`);
+                if (!reponse.ok) throw new Error("Erreur de chargement : " + nom);
+
+                const articleJSON = await reponse.json();
+                const article = articleJSON[Object.keys(articleJSON)[0]];
+
+                const carte = document.createElement("li");
+                carte.classList.add("carte-ressource");
+
+                const lien = document.createElement("a");
+                lien.classList.add("lien-carte-ressource");
+                lien.href = `affichage-article.html?article=${id}`;
+
+                const image = document.createElement("img");
+                image.src = article.image;
+                image.alt = article.titre;
+
+                const titre = document.createElement("h3");
+                titre.textContent = article.titre;
+
+                const description = document.createElement("p");
+                description.textContent = article.resume;
+
+                lien.append(titre, image, description);
+                carte.append(lien);
+                liste.append(carte);
+
+                return;
+            }
+        }
+
+        return;
+    }
+
+    // Ressource classique
     const carte = document.createElement("li");
     carte.classList.add("carte-ressource");
 
-    // Toute la carte est un lien
     const lien = document.createElement("a");
     lien.classList.add("lien-carte-ressource");
     lien.href = "page-produit.html?id=" + encodeURIComponent(id);
@@ -105,13 +152,13 @@ function ajouterRessource(id, ressource) {
 
     lien.append(titre, image, description);
 
-    // Prix : affiché seulement s'il existe, "Gratuit" si c'est 0
     if (ressource.prix !== undefined) {
         const prix = document.createElement("p");
         prix.classList.add("prix");
         prix.textContent = ressource.prix === 0
             ? "Gratuit"
             : ressource.prix.toLocaleString("fr-FR", { style: "currency", currency: "EUR" });
+
         lien.append(prix);
     }
 

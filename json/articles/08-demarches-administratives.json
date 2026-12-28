@@ -174,7 +174,7 @@
       {
         "type": "bouton",
         "texte": "Découvrir le mini-guide",
-        "lien": "",
+        "lien": "page-produit.html?id=MiniGuideMaTeteDeborde",
         "style": {
           "placement": "centre",
           "fond": "peche"
@@ -187,7 +187,7 @@
       {
         "type": "bouton",
         "texte": "Découvrir la fiche",
-        "lien": "",
+        "lien": "page-produit.html?id=MaSemaineFamiliale",
         "style": {
           "placement": "centre",
           "fond": "bleu"

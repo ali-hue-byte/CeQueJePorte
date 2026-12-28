@@ -104,6 +104,7 @@
             "description": "Commencez par quelques objets en état et choisissez le mode de transmission qui vous convient. Le service CQJP reste à venir.",
             "ressources": [
                 "SecondeVie",
+                "10-seconde-vie",
                 "MiniGuideMaTeteDeborde"
             ]
         }

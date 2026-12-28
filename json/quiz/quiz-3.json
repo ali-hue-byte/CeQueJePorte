@@ -131,8 +131,7 @@
             "profil": "Un besoin de simplification globale",
             "description": "Commencez par le mini-guide pour faire le point, puis choisissez une ou deux fiches adaptées à vos besoins plutôt que d'utiliser tout le kit.",
             "ressources": [
-                "MiniGuideMaTeteDeborde",
-                "PackOrganisation"
+                "MiniGuideMaTeteDeborde"
             ]
         }
     ]

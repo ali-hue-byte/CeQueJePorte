@@ -214,7 +214,7 @@
       {
         "type": "bouton",
         "texte": "Découvrir la fiche",
-        "lien": "",
+        "lien": "page-produit.html?id=SecondeVie",
         "style": {
           "placement": "centre",
           "fond": "vert"

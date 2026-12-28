@@ -140,7 +140,7 @@
         {
             "profil" : "Un rythme plutôt gérable",
             "description" : "Vous pouvez conserver ce qui vous convient et choisir une ressource si elle vous est utile.",
-            "ressources" : ["MaSemaineFamiliale"]
+            "ressources" : ["MaSemaineFamiliale", "03-trois-priorites"]
         },
         {
             "profil" : "Un quotidien à alléger",
