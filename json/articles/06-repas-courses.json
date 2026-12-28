@@ -1,0 +1,148 @@
+{
+  "06-repas-courses": {
+    "titre": "Qu'est-ce qu'on mange ce soir ? Et si cette question devenait plus simple ?",
+    "theme": "Organisation du quotidien",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Planifiez quelques repas express, préparez une liste de courses et partagez les achats pour simplifier votre quotidien familial.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Qu'est-ce qu'on mange ce soir ? Et si cette question devenait plus simple ?",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Il est 18 heures. Vous rentrez du travail, les enfants ont faim et vous ouvrez le réfrigérateur en espérant trouver une idée.\n\nVous n'avez pas forcément besoin d'une nouvelle recette. Vous avez surtout besoin de prendre une décision de moins."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Planifier quelques repas, sans planifier toute sa vie"
+      },
+      {
+        "type": "texte",
+        "texte": "Commencez par regarder ce que vous avez déjà dans vos placards et votre réfrigérateur."
+      },
+      {
+        "type": "texte",
+        "texte": "Repérez les jours où vous aurez le moins de temps et choisissez quelques plats simples, que votre foyer apprécie et que vous pourrez adapter à vos besoins."
+      },
+      {
+        "type": "sous-titre3",
+        "texte": "Quelques idées de repas express"
+      },
+      {
+        "type": "texte",
+        "texte": "- Des pâtes à la sauce tomate et aux légumes.\n- Une omelette accompagnée de pain et de crudités.\n- Du riz, des légumes et une source de protéines de votre choix.",
+        "style": {
+          "fond": "peche",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Pour les goûters, quelques associations faciles à préparer, comme un fruit et un yaourt ou du pain et du fromage, peuvent aussi servir d'idées."
+      },
+      {
+        "type": "texte",
+        "texte": "Adaptez ces propositions aux goûts, aux allergies, à l'âge et aux besoins de votre foyer.",
+        "style": {
+          "texte": "marine",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Transformer les idées de repas en liste de courses"
+      },
+      {
+        "type": "texte",
+        "texte": "À partir des repas choisis, notez uniquement les ingrédients manquants et les quantités utiles pour votre famille."
+      },
+      {
+        "type": "texte",
+        "texte": "Regroupez ensuite les achats par rayon : fruits et légumes, produits frais, épicerie et autres besoins."
+      },
+      {
+        "type": "texte",
+        "texte": "Vous pouvez indiquer ce qui est indispensable aujourd'hui et ce qui peut attendre.",
+        "style": {
+          "bordure": "vert",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Partager les courses quand la journée déborde"
+      },
+      {
+        "type": "texte",
+        "texte": "Si vous rentrez plus tard que prévu, une liste claire peut faciliter une demande de relais."
+      },
+      {
+        "type": "texte",
+        "texte": "Précisez les quelques produits nécessaires, les quantités et, si vous le souhaitez, les alternatives acceptables lorsque le produit n'est pas disponible."
+      },
+      {
+        "type": "texte",
+        "texte": "Cela évite à l'autre personne de devoir vous appeler à chaque rayon."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "4. Garder de la souplesse"
+      },
+      {
+        "type": "texte",
+        "texte": "Un repas peut être déplacé. Une invitation peut changer votre semaine. Une journée fatigante peut vous donner envie d'un dîner plus simple."
+      },
+      {
+        "type": "texte",
+        "texte": "Votre planning doit pouvoir s'adapter à votre quotidien, pas l'inverse.",
+        "style": {
+          "fond": "peche",
+          "arrondi": "oui",
+          "placement": "centre"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "5. Une fiche pour vous aider à commencer"
+      },
+      {
+        "type": "texte",
+        "texte": "Nous avons créé Repas et courses, une fiche pour noter vos idées de repas express, préparer votre liste et partager les achats lorsque c'est possible."
+      },
+      {
+        "type": "texte",
+        "texte": "Découvrez-la et réutilisez-la à votre rythme."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la fiche",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "vert"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

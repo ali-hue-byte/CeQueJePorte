@@ -1,0 +1,214 @@
+{
+  "08-demarches-administratives": {
+    "titre": "Et si vous arrêtiez de garder vos démarches administratives dans votre tête ?",
+    "theme": "Organisation du quotidien",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Rassemblez vos démarches familiales, distinguez les échéances et identifiez la prochaine action sans tout garder en tête.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Et si vous arrêtiez de garder vos démarches administratives dans votre tête ?",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Un document à envoyer à l'école. Une facture à vérifier. Un rendez-vous à prendre. Une réponse que vous attendez depuis plusieurs jours.\n\nCes démarches prennent parfois autant de place dans notre esprit que le temps nécessaire pour les réaliser.\n\nLe plus difficile n'est pas toujours de les faire. C'est de devoir se rappeler où l'on en est."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Rassembler ce qui reste à faire"
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez un endroit unique pour noter les démarches en cours. Un carnet, une feuille ou un outil numérique peuvent suffire."
+      },
+      {
+        "type": "texte",
+        "texte": "Commencez par une liste simple, sans chercher à tout classer immédiatement.",
+        "style": {
+          "bordure": "bleu",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Transformer chaque démarche en une prochaine action"
+      },
+      {
+        "type": "texte",
+        "texte": "Une note comme « école » ou « facture » ne vous indique pas forcément quoi faire. Essayez plutôt de préciser la prochaine action à réaliser."
+      },
+      {
+        "type": "sous-titre2",
+        "texte": "\tQuelques exemples"
+      },
+      {
+        "type": "tableau",
+        "colonnes": [
+          "Démarche",
+          "Prochaine action"
+        ],
+        "lignes": [
+          [
+            "École",
+            "Vérifier le document attendu."
+          ],
+          [
+            "Facture",
+            "Retrouver la référence et la date indiquée."
+          ],
+          [
+            "Rendez-vous",
+            "Contacter le service concerné."
+          ],
+          [
+            "Dossier envoyé",
+            "Vérifier si une réponse est arrivée."
+          ]
+        ],
+        "style": {
+          "bordure": "marine",
+          "fond": "blanc"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Une action précise peut être plus facile à traiter qu'un dossier entier.",
+        "style": {
+          "placement": "droite",
+          "italique": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Identifier les véritables échéances"
+      },
+      {
+        "type": "texte",
+        "texte": "Distinguez les dates confirmées, les dates que vous vous êtes fixées et les démarches dont l'échéance reste à confirmer."
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez jusqu'à trois actions prioritaires, en fonction de leur importance et de votre disponibilité."
+      },
+      {
+        "type": "texte",
+        "texte": "Un dossier peut être important sans nécessiter que vous vous en occupiez aujourd'hui.",
+        "style": {
+          "fond": "peche",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "4. Suivre l'avancement sans y penser tous les jours"
+      },
+      {
+        "type": "texte",
+        "texte": "Attribuez un état simple à chaque démarche pour savoir rapidement où vous en êtes."
+      },
+      {
+        "type": "tableau",
+        "colonnes": [
+          "État",
+          "Signification"
+        ],
+        "lignes": [
+          [
+            "À faire",
+            "La démarche n'a pas encore été commencée."
+          ],
+          [
+            "Envoyé",
+            "Le dossier a été transmis."
+          ],
+          [
+            "En attente de réponse",
+            "Une réponse de l'organisme est attendue."
+          ],
+          [
+            "À relancer",
+            "Une réponse est attendue après une relance."
+          ],
+          [
+            "Terminé",
+            "La démarche est clôturée."
+          ]
+        ],
+        "style": {
+          "fond":"blanc",
+          "bordure":"marine"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Après un envoi, notez la prochaine action utile ou la date de relance. Vous n'avez pas besoin de vérifier constamment un dossier sur lequel vous ne pouvez pas agir pour le moment."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "5. Protéger les documents personnels"
+      },
+      {
+        "type": "texte",
+        "texte": "Un calendrier partagé peut contenir la date d'une démarche, mais n'a pas besoin d'afficher les documents confidentiels ni leurs références sensibles."
+      },
+      {
+        "type": "texte",
+        "texte": "Conservez ces pièces dans un espace protégé et utilisez les canaux indiqués par les organismes concernés.",
+        "style": {
+          "bordure": "vert",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "6. Commencer par une démarche"
+      },
+      {
+        "type": "texte",
+        "texte": "Notre mini-guide gratuit Ma tête déborde vous aide à déposer les préoccupations qui vous occupent et à retrouver quelques priorités."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir le mini-guide",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Vous pouvez également noter les échéances confirmées dans notre fiche Ma semaine familiale."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la fiche",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "bleu"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

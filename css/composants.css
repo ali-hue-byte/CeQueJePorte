@@ -109,6 +109,12 @@ a.bouton-navigation-secondaire {
 .formulaire-court>* {
     margin: 0;
 }
+
+.formulaire-court textarea{
+    resize: vertical;
+    max-height: 10rem;
+    min-height: 5rem;
+}
 /*-----------------------------------------------------*/
 
 /*----------------Couleurs des piliers-----------------*/

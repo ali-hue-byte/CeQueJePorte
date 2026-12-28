@@ -1,0 +1,175 @@
+{
+    "01-charge-mentale-parentale": {
+        "titre": "Charge mentale parentale : et si vous n'aviez pas à tout porter ?",
+        "theme": "Charge mentale et parentalité",
+        "date": "2026-12-28",
+        "image": "img/Placeholder.webp",
+        "resume": "Comprendre la charge mentale du quotidien et découvrir quatre repères pour faire de la place dans sa tête.",
+        "blocs": [
+            {
+                "type": "titre",
+                "texte": "Charge mentale parentale : et si vous n'aviez pas à tout porter ?",
+                "style": {
+                    "souligner": "peche"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Vous êtes en train de préparer le dîner, mais vous pensez déjà au rendez-vous de demain, au goûter des enfants, au document à signer et aux courses qu'il reste à faire."
+            },
+            {
+                "type": "texte",
+                "texte": "Votre journée n'est pas terminée que celle de demain occupe déjà votre esprit."
+            },
+            {
+                "type": "texte",
+                "texte": "Et si ce qui vous fatiguait n'était pas seulement tout ce que vous faites, mais aussi tout ce à quoi vous devez penser ?",
+                "style": {
+                    "fond": "rose",
+                    "arrondi": "oui"
+                }
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "1. Qu'est-ce que la charge mentale parentale ?"
+            },
+            {
+                "type": "texte",
+                "texte": "La charge mentale parentale désigne l'effort invisible nécessaire pour anticiper, mémoriser, planifier et coordonner les responsabilités du quotidien familial."
+            },
+            {
+                "type": "texte",
+                "texte": "Prendre un rendez-vous est une tâche. Se souvenir qu'il faut le prendre, trouver un créneau et penser à organiser le déplacement représente aussi une responsabilité."
+            },
+            {
+                "type": "texte",
+                "texte": "Cette organisation invisible peut concerner les mamans, les papas, les parents solos et les couples."
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "2. Comment reconnaître que vous portez beaucoup ?"
+            },
+            {
+                "type": "texte",
+                "texte": "Peut-être vous reconnaissez-vous dans certaines de ces situations :"
+            },
+            {
+                "type": "texte",
+                "texte": "- Vous pensez constamment aux choses qu'il reste à faire.\n- Vous avez du mal à identifier ce qui est réellement prioritaire.\n- Vous vous reposez physiquement, mais votre esprit continue de s'organiser.\n- Vous aimeriez demander de l'aide sans savoir par où commencer."
+            },
+            {
+                "type": "texte",
+                "texte": "Cela ne signifie pas que vous êtes mal organisé. Il est parfois simplement difficile de tout porter en même temps.",
+                "style": {
+                    "fond": "rose",
+                    "arrondi": "oui"
+                }
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "3. Quatre petits pas pour alléger votre quotidien"
+            },
+            {
+                "type": "tableau",
+                "colonnes": [
+                    "Étape",
+                    "Action",
+                    "Objectif"
+                ],
+                "lignes": [
+                    [
+                        "1. Décharger",
+                        "Notez ce qui occupe votre esprit.",
+                        "Libérer votre esprit sans chercher immédiatement à classer."
+                    ],
+                    [
+                        "2. Clarifier",
+                        "Identifiez jusqu'à trois priorités pour aujourd'hui.",
+                        "Savoir ce qui compte maintenant. Une seule priorité peut suffire."
+                    ],
+                    [
+                        "3. Partager",
+                        "Repérez ce qui pourrait être confié à un proche ou à une personne susceptible de vous aider.",
+                        "Ne plus porter toutes les responsabilités seul."
+                    ],
+                    [
+                        "4. Respirer",
+                        "Prenez un moment pour vous, sans objectif particulier.",
+                        "Retrouver un espace à soi au-delà des obligations."
+                    ]
+                ],
+                "style": {
+                    "bordure": "rose",
+                    "ombre": "oui"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Accordez-vous un moment pour vous, même lorsque tout n'est pas terminé."
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "4. Vous n'avez pas besoin de tout réussir aujourd'hui"
+            },
+            {
+                "type": "texte",
+                "texte": "L'objectif n'est pas de devenir un parent parfaitement organisé."
+            },
+            {
+                "type": "texte",
+                "texte": "C'est de retrouver un peu de disponibilité pour vous-même, votre famille et ce qui compte réellement."
+            },
+            {
+                "type": "texte",
+                "texte": "Si votre quotidien devient trop difficile à porter, vous pouvez également en parler à une personne de confiance ou solliciter un accompagnement professionnel."
+            },
+            {
+                "type": "sous-titre1",
+                "texte": "5. Et si vous commenciez par cinq minutes ?"
+            },
+            {
+                "type": "texte",
+                "texte": "Nous avons imaginé un mini-guide gratuit pour vous accompagner dans ce premier pas."
+            },
+            {
+                "type": "sous-titre2",
+                "texte": "Ma tête déborde",
+                "style": {
+                    "placement": "centre",
+                    "souligner": "peche"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "5 minutes pour y voir plus clair.",
+                "style": {
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "bouton",
+                "texte": "Télécharger mon mini-guide gratuit",
+                "lien": "",
+                "style": {
+                    "placement": "centre"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "Ce Que Je Porte",
+                "style": {
+                    "placement": "centre",
+                    "gras": "oui"
+                }
+            },
+            {
+                "type": "texte",
+                "texte": "C'est posé. Pour mieux respirer.",
+                "style": {
+                    "placement": "centre",
+                    "italique": "oui"
+                }
+            }
+        ]
+    }
+}

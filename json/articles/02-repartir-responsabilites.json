@@ -1,0 +1,144 @@
+{
+  "02-repartir-responsabilites": {
+    "titre": "Partager les tâches, c'est bien. Partager la responsabilité, c'est mieux.",
+    "theme": "Charge mentale et parentalité",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Partager les tâches ne suffit pas toujours. Des pistes concrètes pour répartir aussi la charge mentale, en couple ou en famille monoparentale.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Partager les tâches, c'est bien. Partager la responsabilité, c'est mieux.",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "« Dis-moi ce que je dois faire, je vais t'aider. »",
+        "style": {
+          "italique": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Cette phrase part souvent d'une bonne intention. Mais si l'une des personnes doit toujours anticiper, expliquer, rappeler et vérifier, une partie de la charge mentale reste sur ses épaules."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Quelle différence entre une tâche et une responsabilité ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Faire les courses, c'est acheter les produits."
+      },
+      {
+        "type": "texte",
+        "texte": "Prendre en charge les courses, c'est aussi vérifier ce qui manque, préparer la liste, choisir le bon moment et signaler si quelque chose n'a pas pu être acheté."
+      },
+      {
+        "type": "texte",
+        "texte": "La différence est importante : il ne s'agit pas seulement de se répartir des actions, mais aussi de partager ce qu'il faut penser pour les réaliser.",
+        "style": {
+          "fond": "vert",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Comment mieux répartir les responsabilités familiales ?"
+      },
+      {
+        "type": "sous-titre3",
+        "texte": "\t1. Rendre visible ce que chacun porte"
+      },
+      {
+        "type": "texte",
+        "texte": "Prenez quelques minutes pour nommer les responsabilités qui reviennent régulièrement : repas, rendez-vous, école, linge, courses ou démarches administratives."
+      },
+      {
+        "type": "sous-titre3",
+        "texte": "\t2. Choisir une responsabilité précise"
+      },
+      {
+        "type": "texte",
+        "texte": "Commencez par une seule. Convenez ensemble de ce qu'elle comprend, de sa fréquence et de la manière de se prévenir en cas d'imprévu."
+      },
+      {
+        "type": "sous-titre3",
+        "texte": "\t3. Accepter une autre manière de faire"
+      },
+      {
+        "type": "texte",
+        "texte": "L'autre personne ne fera pas nécessairement les choses exactement comme vous. L'essentiel est de s'accorder sur le résultat attendu, pas de tout contrôler."
+      },
+      {
+        "type": "sous-titre3",
+        "texte": "\t4. Ajuster sans jugement"
+      },
+      {
+        "type": "texte",
+        "texte": "Une semaine plus tard, voyez ce qui fonctionne et ce qui mérite d'être simplifié. La répartition peut évoluer selon les disponibilités de chacun."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Et lorsqu'on est parent solo ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Partager ne signifie pas forcément vivre avec un partenaire."
+      },
+      {
+        "type": "texte",
+        "texte": "Il peut s'agir de demander à un proche de récupérer les enfants, de solliciter une aide ponctuelle auprès d'une association ou d'organiser un échange de services avec un autre parent, lorsque cela est possible."
+      },
+      {
+        "type": "texte",
+        "texte": "Si aucune aide n'est disponible, simplifier ou reporter une responsabilité peut aussi être une piste. Vous n'avez pas à vous reprocher de ne pas pouvoir déléguer.",
+        "style": {
+          "fond": "lavande",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Commencer par une chose à partager"
+      },
+      {
+        "type": "texte",
+        "texte": "Quelle responsabilité aimeriez-vous ne plus porter seul(e) cette semaine ?",
+        "style": {
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Pour vous aider à y voir plus clair, nous avons conçu la fiche Répartir les responsabilités."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la fiche",
+        "lien": "",
+        "style": {
+          "placement": "centre"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

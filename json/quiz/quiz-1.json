@@ -1,75 +1,13 @@
 {
     
-    "nom": "Quel est votre niveau de charge mentale ?",
+    "nom": " Comment je vis mon organisation en ce moment ?",
     "couleur": "rose",
     "questions": [
         {
-            "question": "Qui planifie les rendez-vous ?",
+            "question": "Combien de fois gardez-vous en tête des choses à faire quand vous faites autre chose ?",
             "reponses": {
                 "Reponse 1": [
-                    "Presque toujours moi",
-                    3
-                ],
-                "Reponse 2": [
-                    "Plutôt moi",
-                    2
-                ],
-                "Reponse 3": [
-                    "On se partage",
-                    1
-                ],
-                "Reponse 4": [
-                    "Rarement moi",
-                    0
-                ]
-            },
-            "poids": 3
-        },
-        {
-            "question": "Qui pense aux repas et aux courses ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Toujours moi",
-                    3
-                ],
-                "Reponse 2": [
-                    "Souvent moi",
-                    2
-                ],
-                "Reponse 3": [
-                    "À tour de rôle",
-                    1
-                ],
-                "Reponse 4": [
-                    "Pas moi",
-                    0
-                ]
-            },
-            "poids": 2
-        },
-        {
-            "question": "Avez-vous peur d’oublier quelque chose d’important ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Tous les jours",
-                    3
-                ],
-                "Reponse 2": [
-                    "Rarement",
-                    1
-                ],
-                "Reponse 3": [
-                    "Jamais",
-                    0
-                ]
-            },
-            "poids": 3
-        },
-        {
-            "question": "Quand vous déléguez, devez-vous expliquer ou vérifier ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Toujours",
+                    "Presque tous les jours",
                     3
                 ],
                 "Reponse 2": [
@@ -81,39 +19,17 @@
                     1
                 ],
                 "Reponse 4": [
-                    "Non",
+                    "Rarement ou jamais",
                     0
                 ]
             },
             "poids": 1
         },
         {
-            "question": "Combien de temps avez-vous pour vous chaque semaine ?",
+            "question": "À quelle fréquence avez-vous plusieurs tâches à anticiper en même temps ?",
             "reponses": {
                 "Reponse 1": [
-                    "Aucun",
-                    3
-                ],
-                "Reponse 2": [
-                    "Moins d'une heure",
-                    2
-                ],
-                "Reponse 3": [
-                    "De 1 à 3 heures",
-                    1
-                ],
-                "Reponse 4": [
-                    "Plus de 3 heures",
-                    0
-                ]
-            },
-            "poids": 2
-        },
-        {
-            "question": "Le soir, vos pensées tournent-elles autour de ce qu'il reste à faire demain ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Presque toujours",
+                    "Presque tous les jours",
                     3
                 ],
                 "Reponse 2": [
@@ -125,28 +41,116 @@
                     1
                 ],
                 "Reponse 4": [
-                    "Jamais",
+                    "Rarement ou jamais",
                     0
                 ]
             },
-            "poids": 4
+            "poids": 2
+        },
+        {
+            "question": "À quelle fréquence devez-vous penser aux rappels ou aux démarches pour les autres ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Presque tous les jours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent",
+                    2
+                ],
+                "Reponse 3": [
+                    "Parfois",
+                    1
+                ],
+                "Reponse 4": [
+                    "Rarement ou jamais",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "À quelle fréquence hésitez-vous sur ce qu'il faut traiter en premier ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Presque tous les jours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent",
+                    2
+                ],
+                "Reponse 3": [
+                    "Parfois",
+                    1
+                ],
+                "Reponse 4": [
+                    "Rarement ou jamais",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": " À quelle fréquence avez-vous l'impression de manquer de temps pour vous ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Presque tous les jours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent",
+                    2
+                ],
+                "Reponse 3": [
+                    "Parfois",
+                    1
+                ],
+                "Reponse 4": [
+                    "Rarement ou jamais",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "À quelle fréquence avez-vous du mal à déposer ou à partager ce qui vous préoccupe ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Presque tous les jours",
+                    3
+                ],
+                "Reponse 2": [
+                    "Souvent",
+                    2
+                ],
+                "Reponse 3": [
+                    "Parfois",
+                    1
+                ],
+                "Reponse 4": [
+                    "Rarement ou jamais",
+                    0
+                ]
+            },
+            "poids": 3
         }
     ],
     "resultats" : [
         {
-            "profil" : "Charge légère",
-            "description" : "Vous gérez bien l’équilibre. La charge est répartie et vous gardez du temps pour vous.",
-            "ressources" : ["planningFamilial", "CalendrierAnniversaires"]
+            "profil" : "Un rythme plutôt gérable",
+            "description" : "Vous pouvez conserver ce qui vous convient et choisir une ressource si elle vous est utile.",
+            "ressources" : ["MaSemaineFamiliale"]
         },
         {
-            "profil" : "Charge modérée",
+            "profil" : "Un quotidien à alléger",
             "description" : "Vous portez une bonne partie de l’organisation du foyer. Ce n’est pas encore l’épuisement, mais mieux répartir maintenant vous évitera d’y arriver.",
-            "ressources" : ["Checklist", "TachesMenageres"]
+            "ressources" : ["MiniGuideMaTeteDeborde", "MaSemaineFamiliale"]
         },
         {
-            "profil" : "Charge élevée",
+            "profil" : "Un besoin de soutien et de simplification",
             "description" : "Vous êtes en première ligne sur presque tout, et ça pèse. Ce n’est pas un manque d’organisation de votre part, la charge est mal répartie.",
-            "ressources" : ["MiniGuideMaTeteDeborde", "AutonomieEnfants"]
+            "ressources" : ["MiniGuideMaTeteDeborde", "RepartirResponsabilites"]
         }
     ]
 }

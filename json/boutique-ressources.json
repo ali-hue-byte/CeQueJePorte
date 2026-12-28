@@ -1,0 +1,88 @@
+{
+    "MiniGuideMaTeteDeborde": {
+        "titre": "Ma tête déborde : 5 minutes pour y voir plus clair",
+        "description": "Un petit guide pour faire le tri dans vos pensées et retrouver un peu de sérénité.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "lienTelechargement": "ressources/CQJP_Mini-guide_Ma-tete-deborde.pdf",
+        "descriptionPlusLongue": "Prenez cinq minutes pour alléger votre charge mentale :\n\n- Déposez toutes vos préoccupations.\n- Identifiez vos 3 vraies priorités du moment.\n- Repérez immédiatement ce qui peut être partagé ou délégué."
+    },
+    "MaSemaineFamiliale": {
+        "titre": "Ma semaine familiale",
+        "description": "Préparer la semaine sans la remplir à tout prix.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "lienTelechargement": "ressources/CQJP_Checklist_Ma-semaine-familiale.pdf",
+        "descriptionPlusLongue": "Gérez votre semaine tout simplement grâce à un planning facile à utiliser. Vous pouvez noter toutes vos tâches pour chaque jour. \n\nSuivez les étapes pour structurer vos activités et classez vos priorités afin de garder une vision claire de ce que vous avez à faire. Un outil pratique pour mieux gérer votre temps et alléger votre charge mentale."
+    },
+    "RentreSansToutRecommencer": {
+        "titre": "Rentrée sans tout recommencer",
+        "description": "Avancer par petites étapes, en famille.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "lienTelechargement": "ressources/CQJP_Checklist_Rentree-sans-tout-recommencer.pdf",
+        "descriptionPlusLongue": "La rentrée scolaire vous stresse ? Vous avez peur d'oublier quelque chose ou de devoir tout préparer au dernier moment ?\n\nCette checklist vous aide à mieux vous organiser pour aborder cette période, grâce à des étapes simples à suivre à votre rythme. Vérifiez les informations importantes, les fournitures, les documents à préparer, les horaires et les trajets.\n\nNotez tout ce qu'il vous reste à faire, les personnes à contacter, les échéances à respecter et les affaires à préparer.\n\nL'objectif n'est pas de tout prévoir à l'avance, mais d'avancer progressivement, sans pression, pour commencer l'année scolaire avec les idées plus claires et l'esprit plus léger."
+    },
+    "RepartirResponsabilites": {
+        "titre": "Répartir les responsabilités",
+        "description": "Rendre les responsabilités visibles, sans jugement.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "lienTelechargement": "ressources/CQJP_Checklist_Repartir-les-responsabilites.pdf",
+        "descriptionPlusLongue": "Vous avez du mal à répartir les responsabilités du quotidien ?\n\nCette fiche pratique vous aide à rendre visibles les tâches de chacun, à mieux organiser leur prise en charge et à identifier les éventuels besoins d'aide.\n\nUn simple tableau de répartition peut créer une différence dans votre qutidien et alléger votre change mentale"
+    },
+    "RepasEtCourses": {
+        "titre": "Repas et courses",
+        "description": "Planifier quelques repas et éviter les achats en double.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "lienTelechargement": "ressources/CQJP_Checklist_Repas-et-courses.pdf",
+        "descriptionPlusLongue": "Organisez vos repas et vos courses plus rapidement grâce à cette fiche pratique.\nPlanifiez vos repas, préparez votre liste de courses et répartissez les achats.\n\nUn support simple pour gagner du temps, éviter les oublis et alléger votre charge mentale."
+    },
+    "SecondeVie": {
+        "titre": "Une seconde vie aux objets",
+        "description": "Faire circuler les objets dont vous n’avez plus besoin.",
+        "prix": 0,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "lienTelechargement": "ressources/CQJP_Checklist_Une-seconde-vie-aux-objets.pdf",
+        "descriptionPlusLongue": "Donnez une seconde vie aux objets et vêtements que vous n'utilisez plus grâce à cette fiche.\n\nSuivez les différentes étapes à votre rythme pour organiser leur transmission simplement et efficacement.\n\nUne façon de faire de la place, d'éviter le gaspillage et de faire circuler ce qui peut encore servir."
+    },
+    "KitRepartition": {
+        "titre": "Kit Répartir les responsabilités",
+        "description": "Un kit pour mieux partager les tâches et les responsabilités du quotidien.",
+        "prix": 2.99,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "descriptionPlusLongue": ""
+    },
+    "KitRepasCourses": {
+        "titre": "Kit Repas et courses",
+        "description": "Un kit pour simplifier la planification des repas et l'organisation des courses.",
+        "prix": 3.99,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "descriptionPlusLongue": ""
+    },
+    "KitRentreeScolaire": {
+        "titre": "Kit Rentrée scolaire sereine",
+        "description": "Un kit pour préparer la rentrée scolaire plus sereinement et avancer étape par étape.",
+        "prix": 3.99,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "descriptionPlusLongue": ""
+    },
+    "PackOrganisation": {
+        "titre": "Pack Organisation familiale",
+        "description": "Un pack pour mieux organiser le quotidien familial et retrouver un équilibre.",
+        "prix": 7.99,
+        "sourceImg": "img/Placeholder.webp",
+        "pages": 1,
+        "descriptionPlusLongue": ""
+    }
+}

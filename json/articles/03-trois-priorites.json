@@ -1,0 +1,146 @@
+{
+  "03-trois-priorites": {
+    "titre": "Trois priorités suffisent pour aujourd'hui",
+    "theme": "Organisation du quotidien",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Découvrez comment choisir jusqu'à trois priorités par jour pour alléger votre charge mentale, sans chercher à tout accomplir.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Trois priorités suffisent pour aujourd'hui",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Il est 7 heures. Les enfants se préparent pour l'école, votre téléphone vous rappelle un rendez-vous et vous pensez déjà au linge, aux courses et aux démarches administratives.\n\nVotre journée vient de commencer, mais votre tête est déjà pleine.\n\nEt si, aujourd'hui, vous n'essayiez pas de tout faire ?"
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Pourquoi une longue liste ne suffit pas toujours"
+      },
+      {
+        "type": "texte",
+        "texte": "Une liste permet de ne pas oublier. Mais elle ne dit pas nécessairement ce qui mérite votre attention maintenant."
+      },
+      {
+        "type": "texte",
+        "texte": "Lorsque chaque tâche semble urgente, faire le tri devient une tâche supplémentaire."
+      },
+      {
+        "type": "texte",
+        "texte": "La méthode des trois priorités vous invite à identifier ce qui compte réellement pour vous aujourd'hui.",
+        "style": {
+          "fond": "rose",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Comment choisir ses trois priorités ?"
+      },
+      {
+        "type": "sous-titre2",
+        "texte": "\t1. Déposez ce qui vous occupe l'esprit"
+      },
+      {
+        "type": "texte",
+        "texte": "Notez vos préoccupations sur une feuille ou dans un carnet, sans vous demander immédiatement dans quel ordre les traiter."
+      },
+      {
+        "type": "sous-titre2",
+        "texte": "\t2. Repérez ce qui compte vraiment"
+      },
+      {
+        "type": "texte",
+        "texte": "Posez-vous quelques questions :\n\n- Quelle échéance ne peut pas attendre ?\n- Quelle action aurait un impact concret sur ma journée ?\n- Que puis-je reporter, simplifier ou partager ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez jusqu'à trois priorités. Une seule peut suffire.",
+        "style": {
+          "fond": "lavande",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre2",
+        "texte": "\t3. Laissez de la place aux imprévus"
+      },
+      {
+        "type": "texte",
+        "texte": "Votre enfant est malade ? Un rendez-vous est déplacé ? Vous avez moins d'énergie que prévu ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Vous pouvez modifier vos priorités. Votre liste est un outil à votre service, pas un engagement à tout accomplir."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Un exemple de journée"
+      },
+      {
+        "type": "texte",
+        "texte": "Voici trois priorités possibles :\n\n1. Envoyer un document administratif avant son échéance.\n2. Préparer les affaires pour la sortie scolaire de demain.\n3. Prendre dix minutes pour soi en fin de journée."
+      },
+      {
+        "type": "texte",
+        "texte": "Le linge, le rangement et les autres tâches peuvent attendre si rien ne les rend indispensables aujourd'hui."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "4. Et le soir, reconnaissez ce que vous avez accompli"
+      },
+      {
+        "type": "texte",
+        "texte": "Peut-être avez-vous réalisé trois priorités. Peut-être seulement une."
+      },
+      {
+        "type": "texte",
+        "texte": "Prenez un instant pour reconnaître ce que vous avez pu faire, et autorisez-vous à laisser le reste de côté.",
+        "style": {
+          "fond": "bleu",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Une journée n'est pas réussie uniquement lorsque toutes les cases sont cochées."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "5. Essayez dès aujourd'hui"
+      },
+      {
+        "type": "texte",
+        "texte": "Notre mini-guide gratuit Ma tête déborde vous accompagne pour déposer vos préoccupations et identifier vos priorités en cinq minutes."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir le mini-guide",
+        "lien": "",
+        "style": {
+          "placement": "centre"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,250 @@
+{
+  "10-seconde-vie": {
+    "titre": "Et si ce qui encombre votre maison devenait utile à quelqu'un d'autre ?",
+    "theme": "Seconde Vie et consommation responsable",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Découvrez comment trier quelques objets, donner, échanger ou vendre ce qui ne vous sert plus et découvrir le projet Seconde Vie.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Et si ce qui encombre votre maison devenait utile à quelqu'un d'autre ?",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Des vêtements devenus trop petits. Des jouets qui ne sont plus utilisés. Un cartable de l'année dernière. Des livres déjà lus.\n\nCes objets s'accumulent au fil du temps. Et parfois, penser à ce qu'il faudrait en faire devient une nouvelle charge mentale.\n\nPlutôt que de vouloir tout ranger en une journée, pourquoi ne pas commencer par quelques objets ?"
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Un petit tri, sans tout bouleverser"
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez un tiroir, une étagère ou une catégorie d'objets.\n\nPosez-vous simplement cette question : « Est-ce que cela nous sert encore ? »\n\nVous n'avez pas besoin de transformer ce moment en grand ménage."
+      },
+      {
+        "type": "texte",
+        "texte": "Votre objectif n'est pas de vider toute la maison. C'est simplement de faire un premier pas.",
+        "style": {
+          "fond": "vert",
+          "texte": "marine",
+          "placement": "centre",
+          "arrondi": "oui",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Donner, échanger ou vendre ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Chaque objet peut avoir une destination différente. Il n'existe pas une seule bonne manière de lui donner une seconde vie."
+      },
+      {
+        "type": "sous-titre2",
+        "texte": "Trois possibilités pour transmettre"
+      },
+      {
+        "type": "texte",
+        "texte": "DONNER",
+        "style": {
+          "fond": "peche",
+          "placement": "gauche",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Transmettre un objet encore utile à une personne ou une association."
+      },
+      {
+        "type": "texte",
+        "texte": "ÉCHANGER",
+        "style": {
+          "fond": "bleu",
+          "placement": "gauche",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Proposer un objet contre un autre dont votre famille a besoin."
+      },
+      {
+        "type": "texte",
+        "texte": "VENDRE",
+        "style": {
+          "fond": "vert",
+          "placement": "gauche",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Récupérer une partie de sa valeur lorsque cela vous convient."
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez ce qui est adapté à votre temps, à vos besoins et à la situation de votre foyer."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Préparer une remise simple et responsable"
+      },
+      {
+        "type": "texte",
+        "texte": "Avant de transmettre un objet, quelques vérifications permettent d'éviter les mauvaises surprises."
+      },
+      {
+        "type": "tableau",
+        "colonnes": [
+          "Étape",
+          "À vérifier"
+        ],
+        "lignes": [
+          [
+            "État",
+            "L'objet est-il propre et en état d'être utilisé ?"
+          ],
+          [
+            "Sécurité",
+            "Présente-t-il un danger ou fait-il l'objet d'un rappel de produit ?"
+          ],
+          [
+            "Description",
+            "Son état et ses éventuels défauts sont-ils clairement indiqués ?"
+          ],
+          [
+            "Photo",
+            "Une photo permet-elle de voir correctement l'objet ?"
+          ],
+          [
+            "Remise",
+            "Le mode de transmission est-il adapté et convenu à l'avance ?"
+          ]
+        ]
+      },
+      {
+        "type": "texte",
+        "texte": "Ne transmettez pas un objet rappelé ou dangereux. Vérifiez son état et sa sécurité ainsi que les éventuels rappels de produits."
+      },
+      {
+        "type": "texte",
+        "texte": "Décrivez son état avec honnêteté, prenez une photo et choisissez un canal de confiance. Convenez d'un mode de remise adapté et ne communiquez que les informations nécessaires."
+      },
+      {
+        "type": "texte",
+        "texte": "Il n'est pas obligatoire de gérer chaque objet individuellement. Vous pouvez aussi regrouper ceux qui peuvent être transmis ensemble.",
+        "style": {
+          "bordure": "bleu",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Seconde Vie : faire circuler les objets entre les familles"
+      },
+      {
+        "type": "texte",
+        "texte": "Nous imaginons Seconde Vie, un projet destiné à faciliter la circulation des objets entre les familles."
+      },
+      {
+        "type": "texte",
+        "texte": "Donner",
+        "style": {
+          "fond": "peche",
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Échanger",
+        "style": {
+          "fond": "bleu",
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Vendre",
+        "style": {
+          "fond": "vert",
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Explorer les enchères",
+        "style": {
+          "fond": "creme",
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Notre vision s'articule autour de ces quatre possibilités : donner, échanger, vendre et, à terme, explorer les enchères."
+      },
+      {
+        "type": "texte",
+        "texte": "La plateforme est encore en préparation. Aucune transaction n'est disponible pour le moment.",
+        "style": {
+          "fond": "lavande",
+          "texte": "blanc",
+          "placement": "centre",
+          "arrondi": "oui",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Et si vous commenciez par un seul objet ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Notre fiche Une seconde vie aux objets vous aide à noter ce que vous souhaitez transmettre, son état, sa destination et la prochaine action."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la fiche",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "vert"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Un objet à la fois, à votre rythme.",
+        "style": {
+          "placement": "centre",
+          "gras": "oui",
+          "italique": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

@@ -5,7 +5,7 @@
 function login(event) {
     event.preventDefault();
     sessionStorage.setItem("isConnect", "true");
-    window.location.href = "confirmationConnexion.html";
+    window.location.href = "confirmation-connexion.html";
 }
 
 function checkIfUserIsLogged() {
@@ -13,7 +13,7 @@ function checkIfUserIsLogged() {
     const isConnect = sessionStorage.getItem("isConnect") === "true";
 
     if (isConnect) {
-        window.location.href = "confirmationConnexion.html";
+        window.location.href = "confirmation-connexion.html";
     }
 }
 

@@ -1,74 +1,76 @@
 {
-    "L'application Ce Que Je Porte": [
+    "Découvrir Ce Que Je Porte": [
         {
-            "question": "Qu'est ce que Ce Que Je Porte ?",
-            "reponse": "Ce Que Je Porte est une application mobile destinée à accompagner les parents dans la gestion de leur charge mentale quotidienne. \n\nElle part d'un constat : les parents doivent souvent penser simultanément aux rendez-vous, aux courses, aux tâches domestiques, aux obligations scolaires, à l'organisation familiale et aux besoins de leurs enfants. \n\nCette accumulation peut générer du stress, de la fatigue et un sentiment d'épuisement. \n\nCe Que Je Porte souhaite proposer une approche différente : plutôt que d'ajouter un outil d'organisation supplémentaire, l'application aide les parents à déposer leurs préoccupations, identifier leurs priorités et partager certaines responsabilités."
+            "question": "Qu'est-ce que Ce Que Je Porte ?",
+            "reponse": "Un projet conçu pour aider les parents à alléger leur charge mentale, organiser leur quotidien et retrouver du temps pour eux."
         },
         {
-            "question": "À qui s'adresse l'application ?",
-            "reponse": "Ce Que Je Porte est ouverte à tous les parents qui veulent s'organiser, se sentir soutenus et retrouver un peu de sérénité au quotidien, quel que soit le nombre d'enfants ou la configuration familiale."
+            "question": "À qui s'adresse Ce Que Je Porte ?",
+            "reponse": "Aux mamans, papas, parents solos, couples et familles recomposées. Chaque famille peut adapter notre méthode à sa réalité."
         },
         {
-            "question": "Sur quels appareils est-elle disponible ?",
-            "reponse": "L'application Ce Que Je Porte sera disponible sur mobile, sur Android et sur iOS."
+            "question": "Comment fonctionne la méthode ?",
+            "reponse": "Elle repose sur quatre piliers : Décharger, Clarifier, Partager et Respirer."
         },
         {
-            "question": "Comment accéder à l'application ?",
-            "reponse": "Vous pourrez la télécharger directement depuis l'App Store pour iOS et le Play Store pour Android. \n\nVous pouvez aussi cliquer sur le bouton 'Téléchargez l'app' dans l'en-tête du site, qui vous guidera vers la bonne boutique selon votre téléphone."
+            "question": "Puis-je utiliser la méthode si je suis parent solo ?",
+            "reponse": "Oui. Vous pouvez organiser votre quotidien individuellement et demander un relais lorsque cela est possible."
         }
     ],
-    "Essai gratuit et abonnement": [
+    "L'application et ses fonctionnalités": [
         {
-            "question": "Quels sont les avantages de l'essai gratuit ?",
-            "reponse": "Avec l'essai gratuit, vous pourrez tester l'application Ce Que Je Porte gratuitement pendant 30 jours, sans engagement. \n\nEnsuite, vous pouvez choisir l'offre Mensuel ou Annuel qui vous convient, ou simplement arrêter, sans aucune obligation."
+            "question": "L'application est-elle disponible ?",
+            "reponse": "Notre application est actuellement en phase de test. Nous communiquerons sur sa disponibilité lorsque cette étape sera terminée."
+        },
+        {
+            "question": "Pourrai-je organiser les rendez-vous, les repas et les courses ?",
+            "reponse": "Ces fonctionnalités font partie des prochaines évolutions envisagées : calendrier familial, planification des repas et liste de courses collaborative."
+        },
+        {
+            "question": "Pourrai-je partager des informations avec un proche ?",
+            "reponse": "Le partage fait partie de notre vision. Les possibilités disponibles et les paramètres de confidentialité seront précisés pour la version proposée."
         }
     ],
-    "Boutique et ressources": [
+    "Quiz et ressources": [
         {
-            "question": "Faut-il un compte pour faire un achat ?",
-            "reponse": "Non, vous pouvez acheter n'importe quel produit disponible sans avoir de compte."
+            "question": "Les quiz sont-ils des diagnostics ?",
+            "reponse": "Non. Nos quiz vous aident à identifier vos besoins et à découvrir des ressources adaptées. Ils ne constituent pas une évaluation médicale ou psychologique."
         },
         {
-            "question": "Comment recevoir ma ressource ?",
-            "reponse": "Après votre achat, vous recevrez votre ressource par e-mail, à l'adresse indiquée lors de la commande."
+            "question": "Dois-je obligatoirement répondre aux quiz ?",
+            "reponse": "Non. Vous êtes libre de consulter directement les ressources et de choisir celle qui vous convient."
         },
         {
-            "question": "Que faire si je ne reçois pas mon e-mail après l'achat ?",
-            "reponse": "Vérifiez d'abord votre dossier de courriers indésirables (spams) et l'adresse e-mail saisie lors de la commande. \n\nSi vous ne recevez toujours rien au bout de quelques minutes, contactez-nous via la page Contact : nous vous renverrons votre ressource."
+            "question": "Le mini-guide est-il gratuit ?",
+            "reponse": "Oui. Ma tête déborde — 5 minutes pour y voir plus clair est notre mini-guide gratuit pour vous accompagner dans vos premières priorités."
         }
     ],
-    "Quiz": [
+    "Essai et abonnement": [
         {
-            "question": "À quoi sert le quiz ?",
-            "reponse": "Le quiz est un outil qui vous aide à mieux comprendre votre situation et vous oriente vers des ressources adaptées à vos réponses. \n\nCe n'est pas un diagnostic médical : il sert uniquement de point de départ pour vous guider."
+            "question": "L'application sera-t-elle payante ?",
+            "reponse": "Nous envisageons un essai gratuit de 30 jours, suivi d'offres mensuelles ou annuelles. Les tarifs et les conditions seront communiqués avant le lancement."
         },
         {
-            "question": "Mes réponses sont-elles conservées ?",
-            "reponse": "Non. Vos réponses ne sont pas enregistrées. \n\nVous pouvez ainsi répondre librement aux questions, en toute confidentialité et sans aucun jugement."
-        },
-        {
-            "question": "Y a-t-il de bonnes ou de mauvaises réponses ?",
-            "reponse": "Non. Les quiz sont conçus pour vous aider à mieux comprendre votre quotidien. Il n'y a aucune bonne ou mauvaise réponse."
-        },
-        {
-            "question": "Les résultats sont-ils fiables ?",
-            "reponse": "Les résultats sont indicatifs et ont pour objectif de vous aider à prendre du recul sur votre situation. \n\nIls ne constituent ni un diagnostic ni une évaluation médicale ou psychologique."
+            "question": "Comment pourrai-je arrêter mon abonnement ?",
+            "reponse": "Les modalités de résiliation seront précisées dans les conditions des offres avant leur commercialisation."
         }
     ],
-    "Communauté": [
+    "Notre communauté et nos futurs projets": [
         {
-            "question": "Qu'est-ce que La Maison Ce Que Je Porte ?",
-            "reponse": "La Maison Ce Que Je Porte est un futur univers communautaire immersif, connecté à l'application mobile Ce Que Je Porte. \n\nIl vous permetteras de se retrouver dans un environnement accueillant, de partager des expériences et de découvrir des ressources."
-        }
-    ],
-    "Maman ambassadrice": [
+            "question": "Qu'est-ce que La Maison ?",
+            "reponse": "Notre futur univers communautaire, imaginé comme une maison où les parents pourront retrouver des espaces d'échanges, de lecture, d'entraide et de détente."
+        },
         {
-            "question": "Qu'est-ce qu'une maman ambassadrice ?",
-            "reponse": "Une maman ambassadrice est une maman qui souhaite faire connaître Ce Que Je Porte, partager son expérience et contribuer à faire vivre la communauté. \n\nElle participe à son développement en partageant les valeurs du projet et en encourageant d'autres mamans à rejoindre cette belle aventure."
+            "question": "Qu'est-ce que Seconde Vie ?",
+            "reponse": "Notre future plateforme autour du don, de l'échange, de la vente et, à terme, de l'exploration des enchères. Elle est actuellement en préparation."
         },
         {
             "question": "Comment devenir maman ambassadrice ?",
-            "reponse": "Vous souhaitez rejoindre l'aventure ? \n\nRendez-vous dans la page Devenir Maman Ambassadrice du site pour découvrir le programme et s'inscrire !"
+            "reponse": "Le programme ambassadrice est en préparation. Il aura pour objectif d'associer les mamans volontaires à l'évolution de Ce Que Je Porte."
+        },
+        {
+            "question": "Comment vous contacter ?",
+            "reponse": "Un espace Contact est prévu pour vous permettre de nous adresser vos questions et suggestions."
         }
     ]
 }

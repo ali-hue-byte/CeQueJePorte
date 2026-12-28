@@ -1,0 +1,138 @@
+{
+  "05-calendrier-familial": {
+    "titre": "Un calendrier familial pour ne plus avoir à tout retenir",
+    "theme": "Organisation du quotidien",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Rassemblez les rendez-vous, les activités, les informations de l’école et les rappels importants dans un calendrier familial facile à consulter.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Un calendrier familial pour ne plus avoir à tout retenir",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Mercredi, rendez-vous chez le dentiste. Jeudi, sortie scolaire avec pique-nique. Vendredi, les enfants doivent apporter quelque chose de vert pour une activité à l'école.\n\nCes petites informations sont parfois dispersées entre les messages, les cahiers de liaison et nos souvenirs.\n\nEt si elles avaient toutes une place ?"
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Pourquoi créer un calendrier familial ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Un calendrier familial permet de visualiser ce qui est prévu, pour qui, et à quel moment. Il devient particulièrement utile lorsqu'il rassemble les engagements importants au même endroit.",
+        "style": {
+          "fond": "bleu",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Quelles informations y inscrire ?"
+      },
+      {
+        "type": "texte",
+        "texte": "Commencez par les catégories qui rythment votre quotidien :"
+      },
+      {
+        "type": "texte",
+        "texte": "- Les rendez-vous des enfants et les activités scolaires.\n- Les rendez-vous médicaux et administratifs.\n- Les horaires de travail et de garde.\n- Les sorties et moments en famille.\n- Les affaires à préparer pour un événement.",
+        "style": {
+          "fond": "rose",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Notez l'heure, la personne concernée et, si nécessaire, le déplacement à prévoir."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Utiliser des codes couleur sans compliquer son organisation"
+      },
+      {
+        "type": "texte",
+        "texte": "Vous pouvez attribuer une couleur à chaque enfant ou à chaque catégorie d'événement, et l'accompagner d'un nom ou d'un libellé."
+      },
+      {
+        "type": "texte",
+        "texte": "Si l'école prévoit une journée où les enfants doivent porter du rouge ou du jaune, inscrivez directement la consigne dans le rendez-vous. La couleur attendue ne doit pas être confondue avec celle utilisée pour classer l'événement.",
+        "style": {
+          "fond": "bleu",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "4. Partager les informations utiles"
+      },
+      {
+        "type": "texte",
+        "texte": "Si plusieurs personnes participent à l'organisation des enfants, convenez ensemble des informations à partager et de la personne chargée de chaque rendez-vous."
+      },
+      {
+        "type": "texte",
+        "texte": "Un calendrier partagé ne signifie pas que tous les événements personnels doivent être visibles par tous.",
+        "style": {
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "5. Prévoir les rappels importants"
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez les rappels qui vous aident vraiment. Par exemple, la veille d'une sortie scolaire pour préparer le pique-nique, ou suffisamment tôt avant un rendez-vous pour anticiper le trajet."
+      },
+      {
+        "type": "texte",
+        "texte": "Vous n'avez pas besoin de transformer chaque événement en notification.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "6. Commencer par une semaine"
+      },
+      {
+        "type": "texte",
+        "texte": "Prenez quelques minutes pour regarder les prochains jours. Identifiez les rendez-vous confirmés, les éventuels chevauchements et ce qui reste à préparer."
+      },
+      {
+        "type": "texte",
+        "texte": "Notre fiche Ma semaine familiale peut vous servir de premier support, dès maintenant."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la fiche",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "bleu"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

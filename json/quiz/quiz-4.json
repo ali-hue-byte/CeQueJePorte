@@ -1,91 +1,110 @@
 {
-    "nom": "Êtes-vous prêt pour la Seconde Vie ?",
+    "nom": "Envie de donner une seconde vie à mes objets ?",
     "couleur": "vert",
     "questions": [
         {
-            "question": "Possedez-vous des objets qui vous étaient utiles au début de votre maternité et que vous n'utilisez plus ?",
-            "reponses": {
-                "Reponse 2": [
-                    "Oui",
-                    1
-                ],
-                "Reponse 3": [
-                    "Non",
-                    0
-                ]
-            },
-            "poids": 3
-        },
-        {
-            "question": "Seriez vous prêt à les donner ou les vendre ?",
-            "reponses": {
-                "Reponse 2": [
-                    "Oui",
-                    1
-                ],
-                "Reponse 3": [
-                    "Non",
-                    0
-                ]
-            },
-            "poids": 3
-        },
-        {
-            "question": "Vous est il déjà arriver d'avoir besoin d'acheté quelque chose pour votre enfant et de réaliser qu'elle est soit trop chère pour son utilisation soit introuvable ?",
+            "question": "Avez-vous envie de faire circuler des objets familiaux dont vous n'avez plus besoin ?",
             "reponses": {
                 "Reponse 1": [
-                    "Oui, souvent",
-                    3
+                    "Pas actuellement",
+                    0
                 ],
                 "Reponse 2": [
-                    "Parfois",
-                    2
-                ],
-                "Reponse 3": [
-                    "Rarement",
+                    "Je pourrais y réfléchir",
                     1
                 ],
+                "Reponse 3": [
+                    "Cela m'intéresse",
+                    2
+                ],
                 "Reponse 4": [
-                    "Jamais",
+                    "J'aimerais essayer bientôt",
+                    3
+                ]
+            },
+            "poids": 1
+        },
+        {
+            "question": "Aimeriez-vous récupérer des objets qui répondent à un besoin réel ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Pas actuellement",
                     0
+                ],
+                "Reponse 2": [
+                    "Je pourrais y réfléchir",
+                    1
+                ],
+                "Reponse 3": [
+                    "Cela m'intéresse",
+                    2
+                ],
+                "Reponse 4": [
+                    "J'aimerais essayer bientôt",
+                    3
+                ]
+            },
+            "poids": 1
+        },
+        {
+            "question": "Aimeriez-vous essayer le don ou l'échange dans un cadre de confiance ?",
+            "reponses": {
+                "Reponse 1": [
+                    "Pas actuellement",
+                    0
+                ],
+                "Reponse 2": [
+                    "Je pourrais y réfléchir",
+                    1
+                ],
+                "Reponse 3": [
+                    "Cela m'intéresse",
+                    2
+                ],
+                "Reponse 4": [
+                    "J'aimerais essayer bientôt",
+                    3
                 ]
             },
             "poids": 2
         },
         {
-            "question": "Seriez vous intéressé par la récupération d'objet de seconde main ?",
+            "question": "Une checklist pour préparer une remise simple vous serait-elle utile ?",
             "reponses": {
                 "Reponse 1": [
-                    "Oui",
-                    2
+                    "Pas actuellement",
+                    0
                 ],
                 "Reponse 2": [
-                    "Oui, mais seulement si c'est un don",
+                    "Je pourrais y réfléchir",
                     1
                 ],
                 "Reponse 3": [
-                    "Non",
-                    0
+                    "Cela m'intéresse",
+                    2
+                ],
+                "Reponse 4": [
+                    "J'aimerais essayer bientôt",
+                    3
                 ]
             },
-            "poids": 3
+            "poids": 2
         }
     ],
     "resultats": [
         {
-            "profil": "Dubitatif",
-            "description": "Vous n'êtes pas encore sûr de votre intérêt envers la fonctionnalité Seconde Vie.",
+            "profil": "À votre rythme",
+            "description": "Aucune démarche n'est nécessaire. Vous pouvez lire une fiche si vous souhaitez découvrir le principe.",
             "ressources": [
-                "GuideSecondeVie"
+                "SecondeVie"
             ]
         },
         {
-            "profil": "Intéressé",
-            "description": "Vous êtes intéressé par la fonctionnalité Seconde Vie.",
+            "profil": "Envie d'essayer",
+            "description": "Commencez par quelques objets en état et choisissez le mode de transmission qui vous convient. Le service CQJP reste à venir.",
             "ressources": [
-                "GuideSecondeVie",
-                "ChecklistDonEchange",
-                "GuideValeurObjets"
+                "SecondeVie",
+                "MiniGuideMaTeteDeborde"
             ]
         }
     ]

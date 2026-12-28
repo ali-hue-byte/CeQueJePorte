@@ -20,8 +20,8 @@
   border-radius: 2rem;
   background-color: var(--couleur-fond-secondaire);
   color: var(--couleur-principale);
-  font-size: 1rem;
   max-width: 90%;
+  
 }
 
 #champ-recherche {
@@ -65,6 +65,7 @@
 }
 .blog-carte-lien p {
   color : var(--couleur-principale);
+  font-size: clamp(0.5rem, 0.25rem + 1vw, 1rem);
 }
 .blog-carte-lien:hover {
   background-color: var(--couleur-pilier-clarifier);
@@ -77,6 +78,6 @@
 
 .blog-carte-titre {
   margin-top: 1rem;
-  font-size: 1.2rem;
+  font-size: clamp(0.75rem, 0.5rem + 1vw, 1.2rem);
 }
 /*-----------------------------------------------------*/

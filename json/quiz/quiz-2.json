@@ -1,118 +1,145 @@
 {
-    "nom": "Quel est le kit le plus adapté pour vous ?",
+    "nom": "Quel mode d'organisation me ressemble ?",
     "couleur": "peche",
     "questions": [
         {
-            "question": "Laquelle de ces choses avez vous le plus de mal à gérer ?",
+            "question": "Comment préférez-vous organiser les jours ordinaires ?",
             "reponses": {
                 "Reponse 1": [
-                    "A rester zen dans les moments de stress",
-                    2
+                    "J'aime préparer presque tous les détails",
+                    3
                 ],
                 "Reponse 2": [
-                    "A s'organiser quotidiennement",
-                    1
-                ],
-                "Reponse 3": [
-                    "A vous libérer du temps pour prendre soin de vous",
-                    0
-                ]
-            },
-            "poids": 3
-        },
-        {
-            "question": "Qu'est ce que vous préféreriez mieux organiser ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Le temps en famille",
-                    1
-                ],
-                "Reponse 2": [
-                    "Les activités du/des enfant(s)",
-                    0
-                ],
-                "Reponse 3": [
-                    "Le temps en dehors de la maison",
-                    2
-                ]
-            },
-            "poids": 2
-        },
-        {
-            "question": "Qu'est ce qui vous serait le plus utile quotidiennement ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Un plannificateur de repas",
-                    0
-                ],
-                "Reponse 2": [
-                    "Un calendrier organiser",
-                    1
-                ],
-                "Reponse 3": [
-                    "Un guide pour mieux gérer votre stress",
-                    2
-                ]
-            },
-            "poids": 3
-        },
-        {
-            "question": "Quelle est votre prioritée quotidiennement ?",
-            "reponses": {
-                "Reponse 1": [
-                    "Le travail",
+                    "Je prépare une bonne partie",
                     2
                 ],
-                "Reponse 2": [
-                    "Les temps familiaux",
-                    0
-                ],
                 "Reponse 3": [
-                    "L'éducation du/des enfant(s)",
+                    "J'anticipe les éléments importants",
                     1
+                ],
+                "Reponse 4": [
+                    "Je préfère décider au moment venu",
+                    0
                 ]
             },
             "poids": 1
         },
         {
-            "question": "Si vous pouviez changer une seule chose dans votre quotidien laquelle choisiriez-vous ?",
+            "question": "Comment préférez-vous préparer les rendez-vous familiaux ?",
             "reponses": {
                 "Reponse 1": [
-                    "Mieux anticiper et répartir mes tâches",
-                    2
+                    "J'aime préparer presque tous les détails",
+                    3
                 ],
                 "Reponse 2": [
-                    "Simplifier la gestion de la maison",
-                    1
+                    "Je prépare une bonne partie",
+                    2
                 ],
                 "Reponse 3": [
-                    "Retrouvez un équilibre entre ma vie familiale et personnelle",
+                    "J'anticipe les éléments importants",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je préfère décider au moment venu",
                     0
                 ]
             },
             "poids": 2
+        },
+        {
+            "question": "Comment choisissez-vous les repas de la semaine ?",
+            "reponses": {
+                "Reponse 1": [
+                    "J'aime préparer presque tous les détails",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je prépare une bonne partie",
+                    2
+                ],
+                "Reponse 3": [
+                    "J'anticipe les éléments importants",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je préfère décider au moment venu",
+                    0
+                ]
+            },
+            "poids": 2
+        },
+        {
+            "question": "Comment abordez-vous les événements et les échéances ?",
+            "reponses": {
+                "Reponse 1": [
+                    "J'aime préparer presque tous les détails",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je prépare une bonne partie",
+                    2
+                ],
+                "Reponse 3": [
+                    "J'anticipe les éléments importants",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je préfère décider au moment venu",
+                    0
+                ]
+            },
+            "poids": 3
+        },
+        {
+            "question": "Quand une semaine chargée arrive, comment préférez-vous vous y préparer ?",
+            "reponses": {
+                "Reponse 1": [
+                    "J'aime préparer presque tous les détails",
+                    3
+                ],
+                "Reponse 2": [
+                    "Je prépare une bonne partie",
+                    2
+                ],
+                "Reponse 3": [
+                    "J'anticipe les éléments importants",
+                    1
+                ],
+                "Reponse 4": [
+                    "Je préfère décider au moment venu",
+                    0
+                ]
+            },
+            "poids": 3
         }
     ],
     "resultats": [
         {
-            "profil": "Stressant",
-            "description": "Vous êtes une personne ayant du mal à gérer le stress du quotidien.",
+            "profil": "Plutôt spontané·e",
+            "description": " Gardez de la liberté : une petite liste peut suffire pour ne pas oublier l'essentiel.",
             "ressources": [
-                "Kit Planning Zen"
+                "RepasEtCourses"
             ]
         },
         {
-            "profil": "Submergé",
-            "description": "Vous vous retrouvez rapidement submergé par le quotidien.",
+            "profil": "Plutôt prévoyant·e",
+            "description": "Anticipez les dates importantes et laissez des espaces libres.",
             "ressources": [
-                "Kit Maison Organisée"
+                "MaSemaineFamiliale", "RentreSansToutRecommencer"
             ]
         },
         {
-            "profil": "Familiale",
-            "description": "Votre plus grande préoccupation est le bien être du cocon familial.",
+            "profil": "Plutôt organisé·e",
+            "description": "Réutilisez votre planning et identifiez les responsabilités que vous pouvez répartir.",
             "ressources": [
-                "Kit En Famille"
+                "MaSemaineFamiliale", "RepartirResponsabilites"
+            ]
+        },
+        {
+            "profil": "Plutôt très planificateur·trice",
+            "description": "Gardez les repères utiles et autorisez-vous à changer de plan sans tout recommencer.",
+            "ressources": [
+                "MaSemaineFamiliale", "MiniGuideMaTeteDeborde"
             ]
         }
     ]

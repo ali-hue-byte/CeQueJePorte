@@ -1,0 +1,126 @@
+{
+  "09-prendre-un-temps-pour-soi": {
+    "titre": "Prendre du temps pour soi sans avoir à le mériter",
+    "theme": "Bien-être des parents",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Découvrez des idées de pauses simples et accessibles pour retrouver un espace à soi, sans ajouter une nouvelle obligation à votre quotidien.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Prendre du temps pour soi sans avoir à le mériter",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Les enfants sont enfin couchés. La maison est plus calme.\n\nVous pourriez vous asseoir quelques minutes, mais vous apercevez le linge, la vaisselle ou la liste des choses à faire demain.\n\nAlors vous vous dites : « Je me reposerai quand j'aurai terminé. »\n\nMais à quel moment tout est-il vraiment terminé ?"
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Le repos n'est pas une récompense"
+      },
+      {
+        "type": "texte",
+        "texte": "Il n'est pas nécessaire d'avoir accompli toutes les tâches de la journée pour s'accorder une pause.\n\nVous pouvez prendre un moment pour vous, même lorsque la maison n'est pas parfaitement rangée ou que certaines choses restent à faire."
+      },
+      {
+        "type": "texte",
+        "texte": "Votre temps compte aussi.",
+        "style": {
+          "fond": "peche",
+          "placement": "centre",
+          "gras": "oui",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Cinq minutes peuvent déjà être un moment à soi"
+      },
+      {
+        "type": "texte",
+        "texte": "Il ne s'agit pas de réaliser une performance ni de suivre une routine parfaite.\n\nSelon ce qui vous fait envie, vous pouvez :"
+      },
+      {
+        "type": "texte",
+        "texte": "- Écouter une chanson que vous aimez.\n\n- Lire quelques pages d'un livre.\n\n- Boire tranquillement une boisson chaude.\n\n- Vous installer près d'une fenêtre.\n\n- Rester simplement au calme, sans objectif particulier.",
+        "style": {
+          "fond": "rose",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Choisissez ce qui vous convient, ou ne choisissez rien du tout si vous préférez simplement vous reposer."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Faire une place à ce moment dans votre quotidien"
+      },
+      {
+        "type": "texte",
+        "texte": "Vous pouvez noter un moment pour vous dans votre planning, au même titre qu'un autre engagement.\n\nSi un proche peut prendre le relais, convenez ensemble d'un créneau. Si ce n'est pas possible, cherchez un moment réalisable dans votre situation, sans négliger les besoins de vos enfants."
+      },
+      {
+        "type": "texte",
+        "texte": "Une pause manquée n'est pas un échec.",
+        "style": {
+          "placement": "droite",
+          "italique": "oui",
+          "texte": "marine"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Reconnaître ce que vous avez déjà accompli"
+      },
+      {
+        "type": "texte",
+        "texte": "À la fin de la journée, au lieu de compter uniquement ce qui reste à faire, prenez un instant pour reconnaître ce que vous avez réalisé.\n\nVous pouvez terminer par cette question : « De quoi ai-je besoin maintenant ? »"
+      },
+      {
+        "type": "texte",
+        "texte": "Une pause ne remplace pas un soutien lorsque les difficultés sont importantes ou durables. Il est légitime d'en parler à une personne de confiance ou à un professionnel.",
+        "style": {
+          "bordure": "lavande",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "Respirer fait partie de notre méthode"
+      },
+      {
+        "type": "texte",
+        "texte": "Chez Ce Que Je Porte, Respirer signifie retrouver un espace pour soi au-delà des obligations du quotidien.\n\nNotre mini-guide gratuit Ma tête déborde vous invite à prendre cinq minutes pour déposer, clarifier, partager et souffler."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir le mini-guide",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "vert"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

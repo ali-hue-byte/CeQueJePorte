@@ -1,0 +1,148 @@
+{
+  "07-rentree-scolaire": {
+    "titre": "La rentrée scolaire : et si on ne repartait pas de zéro ?",
+    "theme": "Organisation du quotidien",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Une méthode simple pour préparer les fournitures, les documents, les trajets et les rappels scolaires sans tout recommencer.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "La rentrée scolaire : et si on ne repartait pas de zéro ?",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Les vacances se terminent. Il faut penser aux fournitures, aux vêtements, aux inscriptions, aux horaires et aux documents demandés par l'école.\n\nMais avant de tout acheter et de tout organiser, prenez un instant pour regarder ce qui est déjà prêt."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Commencer par ce que vous avez"
+      },
+      {
+        "type": "texte",
+        "texte": "Consultez la liste de fournitures communiquée par l'établissement. Regardez les sacs, trousses, cahiers et vêtements que vos enfants peuvent encore utiliser."
+      },
+      {
+        "type": "texte",
+        "texte": "Notez ce qui manque réellement. Cela peut éviter les achats en double et vous faire gagner du temps.",
+        "style": {
+          "texte": "vert",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Rassembler les informations importantes"
+      },
+      {
+        "type": "texte",
+        "texte": "Préparez un espace pour retrouver facilement :"
+      },
+      {
+        "type": "texte",
+        "texte": "- Les horaires et les informations de rentrée.\n- Les documents demandés par l'école.\n- Les trajets et les modes de garde.\n- Les dates de réunions et les inscriptions aux activités.",
+        "style": {
+          "bordure": "marine",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Gardez les documents personnels dans un endroit protégé. Le calendrier partagé peut indiquer les échéances sans contenir les pièces confidentielles."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Choisir trois priorités avant le premier jour"
+      },
+      {
+        "type": "texte",
+        "texte": "Par exemple :"
+      },
+      {
+        "type": "texte",
+        "texte": "1. Vérifier les horaires et le trajet.\n2. Préparer les affaires indispensables.\n3. Compléter les documents à remettre.",
+        "style": {
+          "fond": "bleu",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Adaptez ces priorités aux besoins de votre famille. Il n'est pas nécessaire que toutes les activités de l'année soient déjà organisées."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "4. Anticiper les petits rappels de l'école"
+      },
+      {
+        "type": "texte",
+        "texte": "Une sortie scolaire, un pique-nique à prévoir, une journée à thème ou une couleur de vêtement demandée : ce sont souvent de petites informations faciles à oublier."
+      },
+      {
+        "type": "texte",
+        "texte": "Notez la consigne dès que vous la recevez et choisissez, si besoin, un rappel adapté.",
+        "style": {
+          "fond": "peche",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "5. Laisser du temps pour trouver son rythme"
+      },
+      {
+        "type": "texte",
+        "texte": "La première semaine sert aussi à découvrir de nouveaux repères. Les horaires, les routines du matin et les activités pourront évoluer."
+      },
+      {
+        "type": "texte",
+        "texte": "La rentrée n'a pas besoin d'être parfaite pour bien commencer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui",
+          "texte": "marine"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "6. Une checklist pour préparer l'essentiel"
+      },
+      {
+        "type": "texte",
+        "texte": "Notre fiche Rentrée sans tout recommencer vous aide à identifier les affaires à préparer, les échéances, les responsabilités et vos trois priorités."
+      },
+      {
+        "type": "texte",
+        "texte": "Vous pouvez l'utiliser à chaque rentrée, y compris après les vacances scolaires."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la checklist",
+        "lien": "",
+        "style": {
+          "placement": "centre",
+          "fond": "bleu"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

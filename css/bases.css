@@ -32,9 +32,10 @@ html {
     scroll-behavior: smooth;
 }
 
-section{
+section {
     width: 100%;
 }
+
 /*-----------------------------------------------------*/
 
 /*-----------------------Titres------------------------*/
@@ -69,6 +70,7 @@ h3 {
     font-size: clamp(1.25rem, 1rem + 1vw, 4rem);
     line-height: 1.2;
 }
+
 /*-----------------------------------------------------*/
 
 /*------------------------Listes-----------------------*/
@@ -76,12 +78,14 @@ h3 {
 ul {
     margin-top: 0;
 }
+
 /*-----------------------------------------------------*/
 
 /*----------------------Navigation---------------------*/
-nav{
+nav {
     font-family: var(--police-principale);
 }
+
 /*-----------------------------------------------------*/
 
 /*-----------------------Images------------------------*/
@@ -103,9 +107,10 @@ figure {
 }
 
 /* L'image occupe toute la largeur de son conteneur (figure) si elle est seule */
-figure > img:only-child {
+figure>img:only-child {
     width: 100%;
 }
+
 /*-----------------------------------------------------*/
 
 /*----------------------Liens--------------------------*/
@@ -113,11 +118,23 @@ figure > img:only-child {
 header a:visited {
     color: var(--couleur-fond);
 }
+
+.lien-retour {
+    font-weight: 600;
+    color: var(--couleur-principale);
+    text-decoration: none;
+    cursor: pointer;
+    margin: 1rem;
+    align-self: flex-start;
+    font-size: 16px;
+}
+
 /*-----------------------------------------------------*/
 
 /*--------------Formulaires et champs------------------*/
 /* Style des champ de saisie du formulaire  */
-textarea, input{
+textarea,
+input {
     font-size: clamp(1rem, 0.5rem + 1vw, 3.875rem);
     color: var(--couleur-principale);
     padding: 1rem;
@@ -125,6 +142,7 @@ textarea, input{
     border-radius: 40px;
     border: 2px solid var(--couleur-principale);
 }
+
 input {
     height: clamp(2rem, 2rem + 1vw, 3rem);
 }
@@ -136,12 +154,14 @@ textarea:focus {
 }
 
 /* Personnalisation des liens dans les formulaires */
-form a{
-    color: inherit; /* enlève le bleu par défaut */
+form a {
+    color: inherit;
+    /* enlève le bleu par défaut */
     font-weight: bold;
     font-style: italic;
     text-underline-offset: 4px;
 }
+
 /*-----------------------------------------------------*/
 
 /*-----------------Tablette / desktop------------------*/
@@ -151,4 +171,5 @@ form a{
         color: var(--couleur-principale);
     }
 }
+
 /*-----------------------------------------------------*/

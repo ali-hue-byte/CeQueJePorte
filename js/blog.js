@@ -34,7 +34,7 @@ const gestionPagination = creerPagination(
  */
 async function chargerBlog() {
   const nomsArticles = await listerArticles();
-  const data = [];
+  data = [];
   
   for(const nom of nomsArticles){
     const article = await fetch(`json/articles/${nom}`);
@@ -124,7 +124,7 @@ function afficherArticles(articles) {
 
     const lien = document.createElement("a");
     lien.classList.add("blog-carte-lien");
-    lien.href = `affichageArticle.html?article=${article.id}`;
+    lien.href = `affichage-article.html?article=${article.id}`;
 
     const imageConteneur = document.createElement("figure");
     imageConteneur.classList.add("blog-carte-image");
@@ -166,34 +166,20 @@ function afficherArticles(articles) {
 }
 
 /**
- * Récupère les noms des fichiers JSON du dossier `articles/`,
- * nommés selon le format `article-n.json`, où n est un entier
- * positif
+ * Récupère la liste des noms des fichiers JSON des articles
+ * à partir du fichier liste-articles.json situé dans json/articles/
  *
- * La recherche s'arrête après avoir rencontré 5 fichiers
- * consécutifs inexistants
- *
- * @returns {Array<string>} Tableau des noms des fichiers trouvés.
+ * @async
+ * @returns {Array<string>} Tableau contenant les noms des fichiers JSON
  */
 async function listerArticles() {
-    const noms = [];
-    const MAX_ABSENTS_DE_SUITE = 5;
-    let absentsDeSuite = 0;
+    const reponse = await fetch("json/liste-articles.json");
 
-    for (let numero = 1; absentsDeSuite < MAX_ABSENTS_DE_SUITE; numero++) {
-        const nom = `article-${numero}.json`;
-        const reponse = await fetch(`json/articles/${nom}`, { method: "HEAD" });
-
-        if (!reponse.ok) {
-            absentsDeSuite++;
-            continue;
-        }
-
-        absentsDeSuite = 0;
-        noms.push(nom);
+    if (!reponse.ok) {
+        throw new Error("Impossible de charger la liste des articles");
     }
 
-    return noms;
+    return await reponse.json();
 }
 
 

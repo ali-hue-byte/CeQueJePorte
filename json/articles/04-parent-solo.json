@@ -1,0 +1,114 @@
+{
+  "04-parent-solo": {
+    "titre": "Parent solo : comment s'organiser sans s'oublier ?",
+    "theme": "Charge mentale et parentalité",
+    "date": "2026-12-28",
+    "image": "img/Placeholder.webp",
+    "resume": "Des repères concrets pour organiser sa semaine de parent solo, réduire les imprévus et trouver du relais lorsque c'est possible.",
+    "blocs": [
+      {
+        "type": "titre",
+        "texte": "Parent solo : comment s'organiser sans s'oublier ?",
+        "style": {
+          "souligner": "peche"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Quand on gère une grande partie du quotidien seul, le moindre imprévu peut bouleverser toute une journée.\n\nUn enfant malade, une réunion qui se prolonge, un rendez-vous déplacé… Et il faut repenser toute l'organisation.\n\nOn parle souvent d'organisation comme si chacun disposait du même temps, de la même énergie et du même soutien. Pourtant, ce n'est pas toujours le cas."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "1. Construire une semaine qui laisse de la place à la vie"
+      },
+      {
+        "type": "texte",
+        "texte": "Commencez par noter les horaires et les rendez-vous déjà confirmés : école, travail, activités, garde et démarches importantes."
+      },
+      {
+        "type": "texte",
+        "texte": "Repérez les moments où deux contraintes se chevauchent. Votre planning n'a pas besoin d'être rempli du matin au soir. Un espace libre peut vous permettre de faire face à un imprévu ou simplement de souffler."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "2. Simplifier les décisions qui reviennent chaque jour"
+      },
+      {
+        "type": "texte",
+        "texte": "Réutilisez les petites routines qui vous facilitent la vie :\n\n- Quelques idées de repas express.\n- Une liste de courses que vous pouvez compléter au fil de la semaine.\n- Un endroit unique pour noter les informations importantes de l'école.\n- Les affaires du lendemain préparées lorsque vous en avez la possibilité.\n\nIl ne s'agit pas de tout anticiper, mais d'éviter de repartir de zéro chaque jour."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "3. Demander un relais, lorsque c'est possible"
+      },
+      {
+        "type": "texte",
+        "texte": "Une demande précise peut être plus facile à formuler que « J'ai besoin d'aide »."
+      },
+      {
+        "type": "texte",
+        "texte": "Par exemple : « Pourrais-tu récupérer les enfants jeudi après l'école ? » ou « Pourrais-tu me déposer les quelques courses qui manquent ? »",
+        "style": {
+          "fond": "vert",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Un proche, un autre parent ou un service de proximité peut parfois vous apporter un soutien ponctuel.\n\nEt si personne n'est disponible, cela ne signifie pas que vous devez réussir à tout faire seul. Lorsque c'est possible, reportez une tâche non urgente ou choisissez une solution plus simple."
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "4. Vous existez aussi en dehors de votre rôle de parent"
+      },
+      {
+        "type": "texte",
+        "texte": "Votre emploi, vos projets, votre formation, vos envies et votre repos ont également leur place dans votre vie."
+      },
+      {
+        "type": "texte",
+        "texte": "Prendre un moment pour vous ne nécessite pas que tout soit parfaitement réglé. Même un petit moment compte.",
+        "style": {
+          "fond": "peche",
+          "arrondi": "oui"
+        }
+      },
+      {
+        "type": "sous-titre1",
+        "texte": "5. Un premier pas pour votre semaine"
+      },
+      {
+        "type": "texte",
+        "texte": "Notre fiche Ma semaine familiale vous permet de rassembler les rendez-vous, les repas, les responsabilités et jusqu'à trois priorités, tout en préservant un moment pour vous."
+      },
+      {
+        "type": "texte",
+        "texte": "Découvrez-la et adaptez-la à votre réalité."
+      },
+      {
+        "type": "bouton",
+        "texte": "Découvrir la fiche",
+        "lien": "",
+        "style": {
+          "placement": "centre"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "Ce Que Je Porte",
+        "style": {
+          "placement": "centre",
+          "gras": "oui"
+        }
+      },
+      {
+        "type": "texte",
+        "texte": "C'est posé. Pour mieux respirer.",
+        "style": {
+          "placement": "centre",
+          "italique": "oui"
+        }
+      }
+    ]
+  }
+}

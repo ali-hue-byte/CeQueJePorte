@@ -9,8 +9,9 @@ main {
     justify-content: center;
     align-items: start;
     padding: 2rem;
-    gap: 2rem;
     text-align: left;
+    gap: 0;
+    white-space: pre-wrap;
 }
 main * {
     width: fit-content;
@@ -27,38 +28,47 @@ h1 {
 /*-----------------Styles des blocs : fond-----------------*/
 .fond-rose {
     background-color: var(--couleur-pilier-decharger);
+    padding: 0.5rem 2rem;
 }
 
 .fond-lavande {
     background-color: var(--couleur-secondaire);
+    padding: 0.5rem 2rem;
 }
 
 .fond-vert {
     background-color: var(--couleur-pilier-partager);
+    padding: 0.5rem 2rem;
 }
 
 .fond-creme {
     background-color: var(--couleur-fond);
+    padding: 0.5rem 2rem;
 }
 
 .fond-bleu {
     background-color: var(--couleur-pilier-clarifier);
+    padding: 0.5rem 2rem;
 }
 
 .fond-peche {
     background-color: var(--couleur-pilier-respirer);
+    padding: 0.5rem 2rem;
 }
 
 .fond-marine {
     background-color: var(--couleur-principale);
+    padding: 0.5rem 2rem;
 }
 
 .fond-blanc {
     background-color: white;
+    padding: 0.5rem 2rem;
 }
 
 .fond-perso {
     background-color: var(--fond);
+    padding: 0.5rem 2rem;
 }
 
 /*-----------------------------------------------------------*/
@@ -66,38 +76,47 @@ h1 {
 /*-----------------Styles des blocs : bordure-----------------*/
 .bordure-rose {
     border: 3px solid var(--couleur-pilier-decharger);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-lavande {
     border: 3px solid var(--couleur-secondaire);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-vert {
     border: 3px solid var(--couleur-pilier-partager);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-creme {
     border: 3px solid var(--couleur-fond);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-bleu {
     border: 3px solid var(--couleur-pilier-clarifier);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-peche {
     border: 3px solid var(--couleur-pilier-respirer);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-marine {
     border: 3px solid var(--couleur-principale);
+    padding: 0.5rem 2rem;
 }
 
 .bordure-blanc {
     border: 3px solid white;
+    padding: 0.5rem 2rem;
 }
 
 .bordure-perso {
     border: 3px solid var(--bordure);
+    padding: 0.5rem 2rem;
 }
 
 /*-----------------------------------------------------------*/
@@ -231,10 +250,11 @@ h1 {
 /*-----------------------------------------------------------*/
 
 /*-------------------Tableau-------------------*/
-.table {
+.bloc-tableau {
     border: 2px solid var(--couleur-principale);
     max-width: 100vw;
     overflow: hidden;
+    padding: 0;
 }
 .conteneur-tableau{
     overflow-x: auto;
@@ -303,6 +323,14 @@ td {
 
 .ombre {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+}
+
+.gras {
+    font-weight: bold;
+}
+
+.italique {
+    font-style: italic;
 }
 
 /*---------------------------------------------*/

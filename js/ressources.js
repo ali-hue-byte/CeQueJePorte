@@ -4,7 +4,7 @@ const id = new URLSearchParams(document.location.search).get("id");
 const lienRetour = document.getElementById("lien-retour");
 
 async function recup_R_Et_P() {
-    var RP = await fetch('json/boutiqueRessources.json');
+    var RP = await fetch('json/boutique-ressources.json');
     if (!RP.ok) throw new Error("Une erreur de chargement est apparu.");
     var data = await RP.json();
     affichage_R_Et_P(data[id]);
@@ -14,22 +14,22 @@ async function recup_R_Et_P() {
 // ---------- Création des éléments ----------
 async function affichage_R_Et_P(dict) {
     const vise = document.querySelector("#main");
-    
+
 
     // ---------- Titre ----------
     var titre = document.createElement("h2");
     titre.textContent = dict.titre;
-    
+
     var contenuHaut = document.createElement("div");
     contenuHaut.classList.add("bloc");
-    
+
 
     // ---------- Image ----------
     var img = document.createElement("img");
     img.src = dict["sourceImg"];
     img.classList.add("image-Produit");
     img.classList.add("img-ombre");
-    
+
     var contenu = document.createElement("div");
     contenu.classList.add("contenu");
 
@@ -52,17 +52,18 @@ async function affichage_R_Et_P(dict) {
     // ---------- Bouton Télécharger & lien Retour ----------
     var btnTelecharger = document.createElement("a");
     if(dict.prix != 0){
-        btnTelecharger.href = `paimentBoutique.html?produit=${encodeURIComponent(id)}`;
+        btnTelecharger.href = `paiement-boutique.html?produit=${encodeURIComponent(id)}`;
         lienRetour.textContent += "Retour à la boutique";
         lienRetour.href = "boutique.html";
         btnTelecharger.textContent = "Acheter";
     }else{
         btnTelecharger.textContent = "Télécharger";
-        btnTelecharger.href = "confirmationTelechargementRessource.html";
+        btnTelecharger.href = dict.lienTelechargement;
+        btnTelecharger.download = "";
         lienRetour.textContent += "Retour à la liste des ressources";
-        lienRetour.href = "ressourcesGratuites.html";
+        lienRetour.href = "ressources-gratuites.html";
     }
-    
+
     btnTelecharger.classList.add("bouton-navigation");
 
     // ---------- Description ----------
@@ -70,9 +71,6 @@ async function affichage_R_Et_P(dict) {
     descriptionCase.classList.add("description");
     var texte = document.createElement("span");
     texte.textContent = dict.descriptionPlusLongue;
-
-
-
 
 
     // ---------- Liaison ----------
