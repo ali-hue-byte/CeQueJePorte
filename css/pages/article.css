@@ -251,7 +251,6 @@ h1 {
 
 /*-------------------Tableau-------------------*/
 .bloc-tableau {
-    border: 2px solid var(--couleur-principale);
     max-width: 100vw;
     overflow: hidden;
     padding: 0;
