@@ -1,14 +1,15 @@
 /*
  * Fichier : article.css
- * Rôle : Style de la page représentant un exemple d'article
+ * Rôle : Style de la page représentant un d'article
  */
 
+/*------------------ Style général ------------------*/
 main {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: start;
-    padding: 2rem;
+    padding: 1rem;
     text-align: left;
     gap: 0;
     white-space: pre-wrap;
@@ -24,7 +25,7 @@ h1, h2, h3, h4, h4, h5, p {
 h1 {
     margin: auto;
 }
-
+/*----------------------------------------------------*/
 /*-----------------Styles des blocs : fond-----------------*/
 .fond-rose {
     background-color: var(--couleur-pilier-decharger);
