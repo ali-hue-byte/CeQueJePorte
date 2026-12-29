@@ -34,20 +34,19 @@
     margin: 0;
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: start;
     box-sizing: border-box;
-}
-
-.bloc-text>p {
     border-radius: 2rem;
     background-color: var(--couleur-pilier-clarifier);
     padding: 1.5em;
-    flex: 1;
     text-align: left;
     justify-content: center;
-    display: flex;
-    flex-direction: column;
 }
+
+.bloc-text strong{
+    text-align: left;
+}
+
 
 /*--------------------Effet des cartes--------------------*/
 .liste-cartes>li {
@@ -129,10 +128,11 @@
     width: 100%;
 }
 
-.formulaire-court{
+.formulaire-court {
     align-items: start;
 }
-.formulaire-court>*{
+
+.formulaire-court>* {
     display: flex;
     flex-wrap: wrap;
     gap: 2rem;
