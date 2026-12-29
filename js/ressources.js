@@ -13,6 +13,11 @@ async function recup_R_Et_P() {
 
 // ---------- Création des éléments ----------
 async function affichage_R_Et_P(dict) {
+    document.title = `Ce Que Je Porte : ${dict.titre}`;
+
+    const meta = document.querySelector('meta[name="description"]');
+    meta.setAttribute('content', dict.description);
+
     const vise = document.querySelector("#main");
 
 
@@ -51,12 +56,12 @@ async function affichage_R_Et_P(dict) {
 
     // ---------- Bouton Télécharger & lien Retour ----------
     var btnTelecharger = document.createElement("a");
-    if(dict.prix != 0){
+    if (dict.prix != 0) {
         btnTelecharger.href = `paiement-boutique.html?produit=${encodeURIComponent(id)}`;
         lienRetour.textContent += "Retour à la boutique";
         lienRetour.href = "boutique.html";
         btnTelecharger.textContent = "Acheter";
-    }else{
+    } else {
         btnTelecharger.textContent = "Télécharger";
         btnTelecharger.href = dict.lienTelechargement;
         btnTelecharger.download = "";

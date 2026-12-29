@@ -49,8 +49,10 @@ function convertirJSON(article) {
     lienRetour.href = "blog.html";
     main.append(lienRetour);
 
+    document.title = `Ce Que Je Porte : ${article.titre}`;
 
-
+    const meta = document.querySelector('meta[name="description"]');
+    meta.setAttribute('content', article.resume);
 
     article.blocs.forEach((bloc) => {
         let element;
