@@ -157,6 +157,7 @@ function convertirJSON(article) {
 
     });
 }
+
 /**
  * Applique les styles définis dans un objet à un élément HTML
  *

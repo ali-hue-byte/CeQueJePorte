@@ -1,7 +1,6 @@
 /*
  * Fichier : blog.html
- * Rôle : Afficher les articles du blog avec recherche,
- *        filtre par thème et pagination
+ * Rôle : Afficher les articles du blog avec recherche, filtre par thème et pagination
  */
 
 import { creerPagination } from "./pagination.js";

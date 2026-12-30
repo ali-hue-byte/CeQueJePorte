@@ -55,20 +55,23 @@ function trouverResultat(data, score) {
     // Calcul du score maximal 
     // Prend la réponse ayant le plus de points pour chaque question
     let scoreMax = 0;
+    // Calcul du score minimum 
+    // Prend la réponse ayant le moins de points pour chaque question
+    let scoreMin = 0;
     data.questions.forEach(question => {
         const scores = Object.values(question.reponses).map(r => r[1]);
         scoreMax += Math.max(...scores) * question.poids;
+        scoreMin += Math.min(...scores) * question.poids;
     });
 
     // Calcul du nombre de points correspondant à chaque niveau de résultat
     const nombreNiveaux = data.resultats.length;
-    const largeurNiveau = scoreMax / nombreNiveaux;
+    const largeurNiveau = (scoreMax - scoreMin) / nombreNiveaux;
 
     // Identification du niveau correspondant au score obtenu 
     // (en évitant le dépassage de l'indice maximal)
-    const indice = Math.min(Math.floor(score / largeurNiveau), nombreNiveaux - 1);
+    const indice = Math.min(Math.floor((score - scoreMin) / largeurNiveau), nombreNiveaux - 1);
 
-    // Le résultat correspondant au score obtenu à partir du JSON
     return data.resultats[indice];
 }
 
