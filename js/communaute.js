@@ -35,6 +35,7 @@ list_liens.forEach((lien) => {
 
 });
 
+/* ---------------- Observateur pour indiquer l'espace ou on est ---------------- */
 const articles = document.querySelectorAll('.articles-espaces > article');
 
 const observateur = new IntersectionObserver((entrees) => {

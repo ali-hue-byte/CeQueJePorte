@@ -1,4 +1,3 @@
-
 /*
  * Fichier : essai-gratuit-abonnements.css
  * Rôle : styles page "Essai gratuit et abonnements".
@@ -6,13 +5,14 @@
  */
 
 
-/* ------- Titre principal ------- */
+/*-------Titre principal -------*/
 .titre-page {
     text-align: center;
     margin-block: clamp(1rem, 3vw, 3rem);
 }
+/*-------------------------------*/
 
-/* ------ Grille des offres : 3 cartes côte à côte ------- */
+/*------Grille des offres : 3 cartes côte à côte-------*/
 .liste-offres {
     list-style: none;
     margin: 0;
@@ -25,6 +25,7 @@
     row-gap: 0;
 }
 
+
 /* Chaque li  a 8 lignes de la grille */
 .liste-offres > li {
     display: grid;
@@ -33,8 +34,9 @@
     width: clamp(14rem, 62%, 100%);
     margin-bottom: clamp(1.5rem, 6vw, 3rem);
 }
+/*------------------------------------------------------*/
 
-/* ------ Carte d'une offre ----- */
+/*--------Carte d'une offre-------*/
 .carte-offre {
     display: grid;
     grid-row: 1/-1;
@@ -119,12 +121,12 @@
 .carte-offre-details > li + li {
     margin-top: 0.5rem;
 }
+/*-----------------------------------------*/
 
-
-/*------ VERSION ORDINATEUR ----- */
+/*-------VERSION ORDINATEUR-------*/
 @media (min-width: 769px) {
 
-    /* ------ Grille des offres : 3 cartes côte à côte ------- */
+    /* Grille des offres : 3 cartes côte à côte*/
     .liste-offres {
         grid-template-columns: repeat(3, minmax(0, 1fr));
         justify-items: stretch;
@@ -137,8 +139,9 @@
         margin-bottom: 0;
     }
 
-    /* ------ Carte d'une offre ----- */
+    /* Carte d'une offre */
     .carte-offre {
         padding: clamp(1rem, 2.5vw, 3rem);
     }
 }
+/*---------------------------------*/

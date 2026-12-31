@@ -262,13 +262,12 @@ details p {
 
 @media (min-width: 769px) {
 
-    /*---------------Mise en page générale---------------*/
+    /*Mise en page générale */
     .principal {
         flex-direction: row;
     }
-    /*-----------------------------------------------------*/
 
-    /*-------------Menu de navigation interne--------------*/
+    /* Menu de navigation interne */
     .nav-interne {
         margin: 0;
         width: auto;
@@ -292,12 +291,10 @@ details p {
         overflow: visible;
         border-bottom: none;
     }
-    /*-----------------------------------------------------*/
 
-    /*----------------Questions et réponses----------------*/
+    /* Questions et réponses */
     .conteneur-2 {
         width: auto;
     }
-    /*-----------------------------------------------------*/
 }
 /*-----------------------------------------------------*/

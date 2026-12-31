@@ -1,19 +1,22 @@
 /* Fichier : formulaires-confirmation.css
-Rôle : Style des page inscription, connexion, paiment et confirmation
-Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
-*/
+ * Rôle : Style des page inscription, connexion, paiment et confirmation
+ * Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
+ */
 
-
+/*-----------Style général-----------*/
 [hidden] {
     display: none !important;
 }
+/*-----------------------------------*/
 
+/*------------Titre------------*/
 .titre-page {
     text-align: center;
     margin-block: clamp(1rem, 3vw, 2rem);
 }
+/*-----------------------------*/
 
-/* ------ Indicateur d'étapes ------ */
+/*--------Indicateur des étapes--------*/
 .indicateur-etapes {
     list-style: none;
     display: flex;
@@ -29,7 +32,7 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     font-size: clamp(0.75rem, 0.6rem + 1vw, 1.25rem);
 }
 
-/* Fmèche entre deux étapes */
+/* Flèche entre deux étapes */
 .indicateur-etapes>li:not(:last-child)::after {
     content: "→";
     margin-left: 0.5rem;
@@ -54,7 +57,25 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     color: var(--couleur-fond);
 }
 
-/* ------- Formulaire ------*/
+.etape {
+    display: grid;
+    gap: 1rem;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: none;
+}
+
+.etape-titre {
+    padding: 0;
+    margin-bottom: 0.5rem;
+    font-family: var(--police-principale);
+    font-weight: 700;
+    font-size: clamp(1.1rem, 1rem + 1vw, 2rem);
+}
+/*------------------------------------*/
+
+/*----------------Formulaire----------------*/
 .formulaire-etapes {
     display: flex;
     flex-direction: column;
@@ -75,26 +96,6 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     text-align: center;
 }
 
-
-
-.etape {
-    display: grid;
-    gap: 1rem;
-    min-width: 0;
-    margin: 0;
-    padding: 0;
-    border: none;
-}
-
-.etape-titre {
-    padding: 0;
-    margin-bottom: 0.5rem;
-    font-family: var(--police-principale);
-    font-weight: 700;
-    font-size: clamp(1.1rem, 1rem + 1vw, 2rem);
-}
-
-/* Champs --> intitulé + saisie */
 .champ {
     display: grid;
     gap: 0.4rem;
@@ -120,7 +121,6 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     text-align: center;
 }
 
-/* Récap */
 .recapitulatif {
     display: grid;
     grid-template-columns: auto minmax(0, 1fr);
@@ -137,7 +137,6 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     overflow-wrap: anywhere;
 }
 
-/* ----- Bouton ----- */
 .boutons-formulaire {
     display: flex;
     flex-direction: column-reverse;
@@ -148,7 +147,6 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     width: 100%;
 }
 
-/* Bouton "Retour" */
 .boutons-formulaire .bouton-retour {
     background-color: transparent;
     color: var(--couleur-principale);
@@ -161,7 +159,9 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
     scale: 1.03;
 }
 
-/* Page confirmation */
+/*------------------------------------------*/
+
+/*---------------Page confirmation---------------*/
 .confirmation {
     display: flex;
     flex-direction: column;
@@ -187,8 +187,9 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
 .confirmation a.bouton-navigation {
     text-decoration: none;
 }
+/*-----------------------------------------------*/
 
-/* VERSION ORDINATEUR */
+/*-------------VERSION ORDINATEUR-------------*/
 @media (min-width: 769px) {
 
     .indicateur-etapes,
@@ -213,3 +214,4 @@ Organisation : Style de base : version MOBILE ; version ORDI dans le @media.
         margin-left: auto;
     }
 }
+/*--------------------------------------------*/

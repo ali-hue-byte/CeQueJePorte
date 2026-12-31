@@ -1,9 +1,23 @@
+/**
+ * Fichier : faq.js
+ * Rôle : Gère l'affichage des questions fréquentes et leurs réponses dans la page FAQ
+ */
+
+/**
+ * Charge les questions et réponses à partir de `faq.json`
+ */
 async function recupFAQ() {
     const faq = await fetch('json/faq.json');
     if (!faq.ok) throw new Error("Une erreur de chargement est apparu.");
     const data = await faq.json();
     affichage(data);
 }
+
+/**
+ * Affiche le sommaire de la FAQ, organisé en parties + questions
+ * 
+ * @param {Object} faq Object contenant les questions et réponses
+ */
 function affichageSommaire(faq) {
     const boite1 = document.querySelector(".nav-interne");
     const titreSommaire = boite1.querySelector("h3");
@@ -23,7 +37,7 @@ function affichageSommaire(faq) {
 
         const list = faq[nomPartie];
 
-        list.forEach((item, indexQuestion) => { // Chemin.valeur et son indice
+        list.forEach((item, indexQuestion) => {
 
             const content = document.createElement("a");
             content.textContent = item.question;
@@ -47,10 +61,13 @@ function affichageSommaire(faq) {
 
 }
 
+/**
+ * Affiche les questions et leurs réponses
+ * 
+ * @param {Object} faq Object contenant les questions et leur réponses
+ */
 function afficherQuestion(faq) {
     const boite2 = document.querySelector(".conteneur-2");
-
-
 
     Object.keys(faq).forEach((nomPartie, indexP) => { // Pour chaque Partie Dict
         const partie = document.createElement("h2");
@@ -85,6 +102,11 @@ function afficherQuestion(faq) {
 
 let isClick = false;
 
+/**
+ * Utilise un observateur pour suivre le scroll de l'utilisateur et 
+ * indiquer dans le sommaire la question auquel il a défillé la page, en gérant aussi les clicks
+ * sur les liens du sommaire
+ */
 function suivreScroll() {
     const questions = document.querySelectorAll('.details-content > summary');
     const liens = document.querySelectorAll('.nav-interne a');
@@ -110,6 +132,11 @@ function suivreScroll() {
     questions.forEach(q => observateur.observe(q));
 }
 
+/**
+ * Commence l'affichage de la page (C.A.D insertion de contenu dans le HTML)
+ * 
+ * @param {Object} faq Object contenant les questions et réponses
+ */
 function affichage(faq) {
 
     affichageSommaire(faq);

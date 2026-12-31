@@ -4,24 +4,26 @@
  */
 
 
-/* ------ Titre principal ------- */
+/*--------Titre principal---------*/
 .titre-page {
     text-align: center;
     margin-block: clamp(1rem, 3vw, 2.5rem);
 }
+/*--------------------------------*/
 
-/* ------ Mise en page commune aux trois sections ------- */
+/*--------Mise en page commune aux trois sections---------*/
 .section-histoire,
 .section-mission,
 .section-valeurs {
-    display: grid;                         /* Grille : 1 colonne sur mobile */
+    display: grid;  /* Grille : 1 colonne sur mobile */
     gap: 1rem;
-    width: 100%;   /* Toute la largeur sur l'écran */
+    width: 100%; 
     padding-inline: 3%;
     margin-bottom: clamp(1.5rem, 4vw, 3rem);
 }
+/*--------------------------------------------------------*/
 
-/* ------ Titre h2 ------- */
+/*--------Titre h2--------*/
 .section-histoire > h2,
 .section-mission > h2,
 .section-valeurs > h2 {
@@ -32,8 +34,9 @@
 .section-valeurs > h2 {
     text-align: center;
 }
+/*------------------------*/
 
-/* ------ Encadré de texte ------- */
+/*--------Encadré de texte---------*/
 .encadre-texte {
     background-color: var(--couleur-pilier-clarifier);
     border-radius: 1.5rem;
@@ -62,13 +65,14 @@
     flex-direction: column;
     justify-content: center;
 }
+/*----------------------------------*/
 
-/* ------ Images ------- */
+/*--------Images---------*/
+
 .illustration {
     margin: 0;
 }
 
-/* L'image s'adapte à son conteneur | memes forme pour toute | recadre sans déformer */
 .illustration > img {
     display: block;
     width: 100%;
@@ -78,7 +82,6 @@
     border-radius: 1.5rem;
 }
 
-/* -------- Frise d'images de "Notre histoire" : image vertical relié par pointillés */
 .frise-images {
     position: relative;
     isolation: isolate;
@@ -106,9 +109,9 @@
     border-left: 0.22rem dashed var(--couleur-principale);
     transform: translateX(-50%);
 }
+/*------------------------*/
 
-
-/* ------ Valeurs ------- */
+/*--------Valeurs---------*/
 .liste-valeurs {
     list-style: none;
     padding: 0;
@@ -148,16 +151,17 @@
 .valeur-pastille {
     display: grid;
     place-items: center; 
-    width: var(--diametre);                        /* Centre le texte dans le cercle */
-    font-size: calc(var(--diametre) / 9);           /* texte = 1/9 du cercle : ne déborde plus. */
-    aspect-ratio: 1 / 1;                         /* hauteur = largeur : cercle bien dimensionné */
+    width: var(--diametre);
+    font-size: calc(var(--diametre) / 9);  
+    aspect-ratio: 1 / 1;
     overflow-wrap: anywhere;
     border-radius: 50%;
     margin: 0;
     text-align: center;
 }
+/*------------------------*/
 
-/* --------- Mise en page des textes des encadré notre histoire et notre mission ---------*/
+/*---------Mise en page des textes des encadré---------*/
 
 /* Séparer les 4 grands passages notre histoire */
 .intro .passage-histoire {
@@ -178,8 +182,6 @@
     margin-bottom: 0;
 }
 
-/* Notre mission */
-/*Emplacement sous le texte d'intro */
 .intro .introduction-mission {
     margin: 0 0 2rem;
     line-height: 1.6;
@@ -196,7 +198,6 @@
 }
 
 
-/* definitions */
 .intro .pilier-mission > p {
     margin: 0;
     line-height: 1.5;
@@ -212,13 +213,14 @@
     line-height: 1.6;
 }
 
-/* Supprimer la marger de fin */
 .intro .conclusion-mission > p:last-child {
     margin-bottom: 0;
 }
 
+/*-----------------------------------------------------*/
 
-/* ------ Version ordinateur (au dessus de 768px) ------- */
+/*--------Version ordinateur (au dessus de 768px)---------*/
+
 @media (min-width: 769px) {
     /* Histoire : texte à gauche et image à droite (2 colonnes égales) */
     .section-histoire {
@@ -258,3 +260,4 @@
    }
    
 }
+/*--------------------------------------------------------*/

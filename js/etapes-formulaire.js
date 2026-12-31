@@ -24,6 +24,9 @@ const OFFRES = {
 /* ----- Produit de la boutique (lu dans le JSON) ----- */
 let produitChoisi = null;
 
+/**
+ * Charge le produit avec l'ID récupéré en URL
+ */
 async function chargerProduit() {
     const idProduit = parametresAdresse.get("produit");
     if (!idProduit) return;
@@ -33,6 +36,12 @@ async function chargerProduit() {
     produitChoisi = Object.hasOwn(produits, idProduit) ? produits[idProduit] : null;
 }
 
+/**
+ * Formate un prix selon les conventions françaises
+ *
+ * @param {Number} prix Le prix à formater
+ * @returns {String} Le prix formaté avec le symbole euro
+ */
 function formaterPrix(prix) {
     return prix.toLocaleString("fr-FR", { style: "currency", currency: "EUR" });
 }
@@ -50,7 +59,10 @@ const boutonValider = formulaire.querySelector(".bouton-valider");
 
 let indexEtapeCourante = 0; // 0 --> première etape
 
-/* ----- Affichage d'une étape ----- */
+/**
+ * Gère l'affichage des étapes de remplissage du formulaire
+ * @param {Number} index index de l'étape à afficher
+ */
 function afficherEtape(index) {
     indexEtapeCourante = index;
     const estDerniereEtape = index === etapes.length - 1;
@@ -76,18 +88,28 @@ function afficherEtape(index) {
     remplirRecapitulatif();
 }
 
-/* ---- Vérification des champs de l'étape en cours ---- */
+/**
+ * Vérification des champs de l'étape en cours
+ */
 function etapeCouranteEstValide() {
     const champs = [...etapes[indexEtapeCourante].querySelectorAll("input")];
     return champs.every(champ => champ.reportValidity());
 }
 
-/*----- Récapitulatif ----- */
+/**
+ * Récupère la valeur d'un champ du formulaire et supprime les espaces
+ * 
+ * @param {String} nom Le nom du champ à récupérer
+ * @returns {String} La valeur du champ ou une chaîne vide s'il n'existe pas
+ */
 function valeurChamp(nom) {
     const champ = formulaire.elements[nom];
     return champ ? champ.value.trim() : "";
 }
 
+/**
+ * Remplit le récapitulatif avec les données saisies par l'utilisateur
+ */
 function remplirRecapitulatif() {
     const chiffresCarte = valeurChamp("numero-carte").replace(/\D/g, "");
     const donnees = {

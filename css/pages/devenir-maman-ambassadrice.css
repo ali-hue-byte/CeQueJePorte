@@ -4,8 +4,7 @@
  * Organisation : mobile-first, le style de base est celui de la version mobile
  */
 
-
-/* ---------- Section avec texte et images ---------- */
+/*----------Section avec texte et images----------*/
 .text-image {
     display: flex;
     align-items: center;
@@ -28,7 +27,7 @@
     min-width: 0;
 }
 
-/*----------Partie texte du section avec texte et images----------*/
+
 .bloc-text {
     flex: 1 1 10rem;
     margin: 0;
@@ -46,7 +45,7 @@
 .bloc-text strong{
     text-align: left;
 }
-
+/*------------------------------------------------*/
 
 /*--------------------Effet des cartes--------------------*/
 .liste-cartes>li {
@@ -81,6 +80,7 @@
 .description-element {
     text-align: center;
 }
+/*-----------------------------------------------------------*/
 
 /*--------------------Section contenant l'invitation à l'inscription au programme--------------------*/
 .rejoindre-programme {
@@ -116,6 +116,8 @@
 
 /*----------------------------------------------------------------------------------------------------*/
 
+
+/*------------Sections de la page------------*/
 .comment-participer,
 .avantages-programme>h2,
 .objectifs>h2 {
@@ -127,7 +129,9 @@
     justify-content: center;
     width: 100%;
 }
+/*-------------------------------------------*/
 
+/*--------Formulaire d'inscription--------*/
 .formulaire-court {
     align-items: start;
 }
@@ -140,11 +144,11 @@
     justify-content: space-between;
     width: 100%;
 }
+/*----------------------------------------*/
 
 /*------ VERSION ORDINATEUR -----*/
 @media (min-width: 769px) {
 
-    /* ---------- Section avec texte et images ---------- */
     .text-image {
         display: flex;
         flex-direction: row;
@@ -167,3 +171,4 @@
         margin: 0;
     }
 }
+/*-------------------------------*/

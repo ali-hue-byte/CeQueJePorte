@@ -1,8 +1,16 @@
+/**
+ * Fichier : ressources.js
+ * Rôle : Afficher les infos d'une ressource gratuite ou un produit
+ */
+
 // ---------- Récupération de l'ID visée ----------
 const id = new URLSearchParams(document.location.search).get("id");
 
 const lienRetour = document.getElementById("lien-retour");
 
+/**
+ * Récupère les infos de la ressource à partir du JSON `boutique-ressource.json`
+ */
 async function recup_R_Et_P() {
     var RP = await fetch('json/boutique-ressources.json');
     if (!RP.ok) throw new Error("Une erreur de chargement est apparu.");
@@ -11,7 +19,11 @@ async function recup_R_Et_P() {
 }
 
 
-// ---------- Création des éléments ----------
+/**
+ * Ajoute les informations de la ressource dans le HTML
+ * 
+ * @param {Object} dict Object contenant les informations d'une ressource ou produit
+ */
 async function affichage_R_Et_P(dict) {
     document.title = `Ce Que Je Porte : ${dict.titre}`;
 

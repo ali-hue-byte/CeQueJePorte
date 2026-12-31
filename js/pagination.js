@@ -4,13 +4,13 @@
  */
 
 /**
- * Crée un système de pagination réutilisable.
+ * Crée un système de pagination réutilisable
  *
  * @param {Function} afficherElements Fonction qui affiche les éléments d'une page
- * @param {HTMLElement} navigation Conteneur des boutons de pagination
+ * @param {HTMLElement} navigation Conteneur des boutons de nav entre pages
  * @param {number} nbElements Nombre d'éléments par page
  */
-export function creerPagination(afficherElements, navigation, nbElements = 9) {
+export function creerPagination(afficherElements, navigation, nbElements) {
 
     let pageActuelle = 1
     let elements = [];
@@ -46,9 +46,9 @@ export function creerPagination(afficherElements, navigation, nbElements = 9) {
         }
 
         // Boutons numérotés (maximum 4)
-        const taille = Math.min(nbPages, 4);
-        const plusPetit = Math.min(pageActuelle, nbPages - taille + 1);
-        const plusGrand = plusPetit + taille - 1;
+        const nbBtn = Math.min(nbPages, 4);
+        const plusPetit = Math.min(pageActuelle, nbPages - nbBtn + 1);
+        const plusGrand = plusPetit + nbBtn - 1;
 
         for (let i = plusPetit; i <= plusGrand; i++) {
             const bouton = document.createElement("button");

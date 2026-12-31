@@ -14,7 +14,10 @@ function transmetQuizJson(quizName, page, event) {
     window.location.href = `${page}?quiz=${quizName}`;
 }
 
-async function chargerQuiz() {
+/**
+ * Charge et affiche les cartes des quiz disponibles
+ */
+async function chargerEtAfficherQuiz() {
   const nomsQuiz = await listerQuiz();
   const conteneur = document.querySelector(".liste-quiz");
 
@@ -53,6 +56,13 @@ async function chargerQuiz() {
   }
 }
 
+/**
+ * Liste les noms des quiz.
+ * Cherche dans le dossier `json/quiz/` le sfichiers sous la forme `quiz-[NB]`, avec NB un entier,
+ * en autorisant l'absence de 5 nombres consécutifs
+ * 
+ * @returns {Array} tableau contenant les noms des quiz
+ */
 async function listerQuiz() {
     const noms = [];
     const MAX_ABSENTS_DE_SUITE = 5;
@@ -74,4 +84,4 @@ async function listerQuiz() {
     return noms;
 }
 
-chargerQuiz();
+chargerEtAfficherQuiz();
