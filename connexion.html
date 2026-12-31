@@ -95,17 +95,17 @@
                     <label class="champ">
                         <span>Numéro de carte</span>
                         <input type="text" name="numero-carte" inputmode="numeric" autocomplete="cc-number"
-                            pattern="[0-9 ]{13,23}" placeholder="XXXX XXXX XXXX XXXX" required>
+                            pattern="[0-9 ]{13,23}" placeholder="XXXX XXXX XXXX XXXX" value="1234123412341234" readonly>
                     </label>
                     <label class="champ">
                         <span>Date d'expiration</span>
                         <input type="text" name="expiration-carte" autocomplete="cc-exp"
-                            pattern="(0[1-9]|1[0-2])/[0-9]{2}" placeholder="MM/AA" required>
+                            pattern="(0[1-9]|1[0-2])/[0-9]{2}" placeholder="MM/AA" value="02/30" readonly>
                     </label>
                     <label class="champ">
                         <span>Cryptogramme</span>
                         <input type="text" name="cryptogramme-carte" inputmode="numeric" autocomplete="cc-csc"
-                            pattern="[0-9 ]{3,4}" required>
+                            pattern="[0-9 ]{3,4}" value="123" readonly>
                     </label>
                     <p class="mention-donnees">Paiement de démonstration : aucune donnée bancaire n'est envoyé ni
                         sauvegardé.</p>
